@@ -1,20 +1,16 @@
-Download
---------
+== Download
 
-You can download *makeUp* as a ZIP file from https://github.com/dahas/makeup/archive/master.zip[GitHub].
+You can download *makeUp 2.0* as a ZIP file from https://github.com/dahas/makeup2/archive/master.zip[GitHub].
 
-Clone
------
+== Clone
 
 Alternatively you can make a clone of its sources:
 [source,groovy]
 ----
-$ git clone https://github.com/dahas/makeup.git
+$ git clone https://github.com/dahas/makeup2.git
 ----
-Get started
------------
+== Get started
 
-1. Make sure you have the folder `makeup` in the root directory of your project. Rename it, if necessary.
 1. Run composer to install the dependent libraries: + 
 + 
 [source,groovy]
