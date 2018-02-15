@@ -18,7 +18,7 @@ $ git clone https://github.com/dahas/makeup2.git
 $ cd makeup
 $ php composer.phar install
 ----
-1. Set up your webserver to serve from the public directory. Here is an example for an Apache on Ubuntu: + 
+1. Set up your webserver to serve from the public directory. Here is an example of an Apache on Ubuntu: + 
 + 
 [source,groovy]
 ----
