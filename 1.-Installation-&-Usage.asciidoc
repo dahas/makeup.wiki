@@ -11,13 +11,22 @@ $ git clone https://github.com/dahas/makeup2.git
 ----
 == Get started
 
-1. Run composer to install the dependent libraries: + 
+1. Run composer to install the dependent libraries for the php framework: + 
 + 
 [source,groovy]
 ----
 $ cd makeup
 $ php composer.phar install
 ----
+
+1. Change to the public directory and run composer again. It will then install the libraries for the web view: + 
++ 
+[source,groovy]
+----
+$ cd public
+$ php composer.phar install
+----
+
 1. Set up your webserver to serve from the public directory. Here is an example of an Apache on Ubuntu: + 
 + 
 [source,groovy]
