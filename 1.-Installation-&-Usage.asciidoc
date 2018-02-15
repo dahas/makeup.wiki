@@ -23,7 +23,7 @@ $ php composer.phar install
 + 
 [source,groovy]
 ----
-$ cd public
+$ cd ../public
 $ php composer.phar install
 ----
 
