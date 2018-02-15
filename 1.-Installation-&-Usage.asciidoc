@@ -18,13 +18,13 @@ $ git clone https://github.com/dahas/makeup2.git
 $ cd makeup
 $ php composer.phar install
 ----
-1. Create a file named `ìndex.php` in the root directory. Copy and paste the following lines of code into it: + 
+1. Set up your webserver to serve from the public directory. Here is an example for an Apache on Ubuntu: + 
 + 
 [source,groovy]
 ----
-<?php
-require_once('makeup/app/controller/app.php');
-$App = new makeup\app\controller\App();
-$App->execute();
+<VirtualHost *:80>
+    DocumentRoot "/var/www/public"
+    ServerName makeup2.com
+</VirtualHost>
 ----
-6. If you have configured your webserver to serve from your root directory, you can run the app now and see, whether it is working correctly or not.
+6. Run the app now in your webbrowser and see, whether it is working correctly or not.
