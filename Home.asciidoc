@@ -1,4 +1,4 @@
-== About makeUp
+== About makeUp 2.0
 
 *makeUp 2.0* is an easy to use, flexible, endless scalable, lightweight PHP framework. It has everything you need to build awesome web applications from the ground up. 
 
