@@ -23,8 +23,8 @@ $ php composer.phar install
 [source,groovy]
 ----
 <VirtualHost *:80>
-    DocumentRoot "/var/www/public"
-    ServerName makeup2.com
+    DocumentRoot "/var/www/your_project/public"
+    ServerName your_project.tld
 </VirtualHost>
 ----
 6. Run the app now in your webbrowser and see, whether it is working correctly or not.
