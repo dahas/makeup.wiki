@@ -9,7 +9,7 @@ $title = Config::get("page_settings", "title");
 
 == The ini file
 
-The app and every module have their own configuration ini file. All configuration settings of a modules ini file override those of the apps ini, provided that the parameters in both files are identical. 
+The app and every module have their own configuration ini file. All configuration settings of a modules override those of the app, As long as the parameters are set in both files. 
 
 Non global settings are available only in the app.
 
