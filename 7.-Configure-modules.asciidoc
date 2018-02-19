@@ -1,25 +1,81 @@
 The app and every module have their own configuration ini file. All configuration settings of a modules ini file override those of the apps ini, provided that the parameters in both files are identical.
 
-== App settings
+== [app_settings]
 
 [grid="rows",format="csv"]
-[options="header",cols="<,>,>,<,<,<,<"]
+[options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Min Value,Max Value,Default,Type,Global,Description
-**default_module**,,,"home",STRING,No,Rendered module when parameter `mod` is empty.
-**dev_mode**,0,1,1,INT,No,Enables the debug panel.
+Key,Default,Type,Global,Description
+**default_module**,"home",STRING,No,Rendered module when parameter `mod` is empty.
+**dev_mode**,1,INT,No,Enables the debug panel.
 |======================================================
 
-== Page settings
+== [page_settings]
 
 [grid="rows",format="csv"]
-[options="header",cols="<,>,>,<,<,<,<"]
+[options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Min Value,Max Value,Default,Type,Global,Description
-**html_lang**,,,"en",STRING,Yes,HTML language definition.
-**title**,,,"makeup",STRING,Yes,Content of the title tag.
-**protected**,0,1,0,INT,Yes,If 1 user must be signed in.
+Key,Default,Type,Global,Description
+**html_lang**,"en",STRING,Yes,HTML language definition.
+**title**,"",STRING,Yes,Content of the title tag.
+**protected**,0,INT,Yes,If 1 user must be signed in.
 |======================================================
 
+== [metatags]
 
+[grid="rows",format="csv"]
+[options="header",cols="<,<,<,<,<"]
+|======================================================
+Key,Default,Type,Global,Description
+**charset**,"utf-8",STRING,Yes,
+**viewport**,"width=device-width, initial-scale=1",STRING,Yes,
+**description**,"",STRING,Yes,
+**keywords**,"",STRING,Yes,
+**author**,"",STRING,Yes,
+**robots**,"index, follow",STRING,Yes,
+|======================================================
+
+== [meta_http_equiv]
+
+[grid="rows",format="csv"]
+[options="header",cols="<,<,<,<,<"]
+|======================================================
+Key,Default,Type,Global,Description
+**X-UA-Compatible**,"IE=edge",STRING,Yes,
+**content-language**,"en",STRING,Yes,
+|======================================================
+
+== [additional_css_files]
+
+Additional stylesheets must reside in `public/resources/css` folder
+
+[grid="rows",format="csv"]
+[options="header",cols="<,<,<,<,<"]
+|======================================================
+Key,Default,Type,Global,Description
+**screen[]**,"",ARRAY,Yes,Additional stylesheets
+**print[]**,"",ARRAY,Yes,Stylesheets for print version
+|======================================================
+
+== [additional_js_files_head]
+
+JavaScript files that are added to the heade section. Additional stylesheets must reside in `public/resources/js` folder.
+
+[grid="rows",format="csv"]
+[options="header",cols="<,<,<,<,<"]
+|======================================================
+Key,Default,Type,Global,Description
+**js[]**,"",ARRAY,Yes,Additional JavaScript files
+|======================================================
+
+== [additional_js_files_body]
+
+JavaScript files that are added to the body section (before closing body tag). Additional stylesheets must reside in `public/resources/js` folder.
+
+[grid="rows",format="csv"]
+[options="header",cols="<,<,<,<,<"]
+|======================================================
+Key,Default,Type,Global,Description
+**js[]**,"",ARRAY,Yes,Additional JavaScript files
+|======================================================
 
