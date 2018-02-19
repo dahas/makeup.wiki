@@ -27,7 +27,7 @@ RQ::POST("field1");
 
 == Reserved names
 
-Apart from the following names you can name your parameters whatever you like:
+Apart from the following names you can name your additional parameters whatever you like:
 
 [source,groovy]
 ----
