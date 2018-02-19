@@ -8,7 +8,20 @@ Create a module with the CLI
 $ php makeup/cli.phar --create-module YourModule
 ----
 
-3. Check the info in the terminal. All files and folders must have been successfully created.
+1. Check the info in the terminal. All files and folders must have been successfully created.
+
+1. Open your app in the browser and add `?mod=your_module` to the URL to check if it´s working correctly.
+
+1. Back in your IDE open the config file of your module which you´ll find here: `makeup/modules/your_module/config/your_module.ini`. Change the menu section like shown below: + 
++ 
+[source,groovy]
+----
+[menu]
+position = 100
+text = "Your great Module!"
+----
++ 
+When you reload your web browser you´ll notice that the menu has a new item. This makes your module accessible like a regular webpage.
 
 Components of a module
 ----------------------
