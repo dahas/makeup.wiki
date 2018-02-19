@@ -9,6 +9,7 @@ Alternatively you can make a clone of its sources:
 ----
 $ git clone https://github.com/dahas/makeup2.git
 ----
+
 == Get started
 
 1. Run composer to install the dependent libraries for the php framework: + 
