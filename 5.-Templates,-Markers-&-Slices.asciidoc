@@ -47,7 +47,7 @@ Markers are placeholders that will be replaced with dynamic content.
 + 
 I recommend the double-hashtags, but it´s up to you. The decisive factor is that the marker matches its definition in the controller.
 
-- You assign content to the markers in the controllers `build()` methode: + 
+- You assign content to the markers in the controllers `build()` method: + 
 + 
 [source,groovy]
 ----
@@ -57,7 +57,7 @@ $m["##MARKER##"] = "You are beautiful!";
 $m["{{MARKER}}"] = "You are beautiful!";
 ----
 
-- The controller will render the markers when you inject them into the `parse()` methode of the template object: + 
+- The controller will render the markers when you inject them into the `parse()` method of the template object: + 
 + 
 [source,groovy]
 ----
@@ -82,7 +82,7 @@ Slices
 <!-- {{SLICE_ROWS}} end -->
 ----
 
-- With the `getSlice()` methode of the template object you create the slice object in the controller: + 
+- With the `getSlice()` method of the template object you create the slice object in the controller: + 
 + 
 [source,groovy]
 ----
@@ -110,7 +110,7 @@ foreach ($Item = $this->YourService->next()) {
     $s["{{SLICE_ROWS}}"] .= $slice->parse($sm);
 }
 
-// Inject the slices as 2nd parameter into the parse() methode of the template:
+// Inject the slices as 2nd parameter into the parse() method of the template:
 return $this->getTemplate()->parse($m, $s);
 ----
 
