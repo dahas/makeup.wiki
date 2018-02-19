@@ -1,6 +1,6 @@
 == Download
 
-You can download *makeUp 2.0* as a ZIP file from https://github.com/dahas/makeup2/archive/master.zip[GitHub].
+You can download *makeUp 2.0* as a ZIP file from https://github.com/dahas/makeup2/archive/master.zip[GitHub]. Unzip the file to the root directory of your project.
 
 == Clone
 
