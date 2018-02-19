@@ -2,9 +2,12 @@
 
 With the following method you can a setting from the configuration file:
 
-Config::get("page_settings", "title");
+[source,groovy]
+----
+$title = Config::get("page_settings", "title");
+----
 
-== Ini settings
+== The ini file
 
 The app and every module have their own configuration ini file. All configuration settings of a modules ini file override those of the apps ini, provided that the parameters in both files are identical.
 
