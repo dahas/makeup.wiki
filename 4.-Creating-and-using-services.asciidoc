@@ -34,7 +34,6 @@ parent::__construct([
 ----
 /**
  * @Inject("makeup\services\YourService")
- * @var
  */
 private $YourService;
 ----
