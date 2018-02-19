@@ -1,6 +1,6 @@
 == Get a configuration setting
 
-With the following method you can a setting from the configuration file:
+With the following method you can read a setting from the configuration file:
 
 [source,groovy]
 ----
