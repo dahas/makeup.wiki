@@ -1,0 +1,25 @@
+The app and every module have their own configuration ini file. All configuration settings of a modules ini file override those of the apps ini, provided that the parameters in both files are identical.
+
+== App settings
+
+[grid="rows",format="csv"]
+[options="header",cols="<,>,>,<,<,<,<"]
+|======================================================
+Key,Min Value,Max Value,Default,Type,Global,Description
+**default_module**,,,"home",STRING,No,Rendered module when parameter `mod` is empty.
+**dev_mode**,0,1,1,INT,No,Enables the debug panel.
+|======================================================
+
+== Page settings
+
+[grid="rows",format="csv"]
+[options="header",cols="<,>,>,<,<,<,<"]
+|======================================================
+Key,Min Value,Max Value,Default,Type,Global,Description
+**html_lang**,,,"en",STRING,Yes,HTML language definition.
+**title**,,,"makeup",STRING,Yes,Content of the title tag.
+**protected**,0,1,0,INT,Yes,If 1 user must be signed in.
+|======================================================
+
+
+
