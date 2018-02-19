@@ -36,7 +36,7 @@ $YourModule = Module::create("your_module");
 $html = $YourModule->render();
 ----
 + 
-Usually you would assign the rendered result to a marker in the template. Read about this in the section _Templates, Markers & Slices_.
+Usually you would assign the rendered result to a marker in the template. Read about this in the section https://github.com/dahas/makeup2/wiki/5.-Templates,-Markers-&-Slices[Templates, Markers & Slices].
 
 Tasks
 -----
