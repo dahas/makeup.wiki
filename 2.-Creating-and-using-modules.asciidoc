@@ -36,7 +36,7 @@ If you look in the app folder and its controller file, you will notice that the 
 It is possible to use a module in two different ways: 
 
 1. *Standalone* + 
-A standalone module runs in the browser by adding `?mod=your_module&nowrap=1` to the URL. The `nowrap` parameter avoids the modules template being displayed as a subset of the app.
+A standalone module runs in the browser by adding `?mod=your_module&nowrap=1` to the URL. The `nowrap` parameter avoids the module being rendered as a subset of the app.
 
 2. *As an extension* + 
 You can extend modules with as many other modules as you like. Just instantiate an extending module inside the `build()` method of the current module and render it: + 
