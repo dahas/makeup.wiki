@@ -52,7 +52,7 @@ Usually you would assign the rendered result to a marker in the template. Read a
 Tasks
 -----
 
-Public methods of a module are the so called *tasks*. Tasks are perfect for all kind of stuff, but especially to perform asynchronous requests of a module. 
+Public methods of a module are the so called *tasks*. Tasks are perfect for all kind of stuff, but especially to respond to asynchronous requests of a module. 
 
 [source,groovy]
 ----
