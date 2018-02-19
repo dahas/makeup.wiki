@@ -83,7 +83,7 @@ $item = $this->YourService->getByKey("age", 27);
 + 
 [source,groovy]
 ----
-$Item = $this->YourService->create(["Kimberly McGrath", 19, "Dublin", "Ireland"]); 
+$Item = $this->YourService->create("Kimberly McGrath", 19, "Dublin", "Ireland"); 
 ----
 
 *Update an existing item*
