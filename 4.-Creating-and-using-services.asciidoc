@@ -49,7 +49,7 @@ CRUD functions
 ----
 $this->YourService->read(); 
 ----
-1. Now iterate using the `next()` method. + 
+1. Now you can iterate using the `next()` method. + 
 + 
 [source,groovy]
 ----
