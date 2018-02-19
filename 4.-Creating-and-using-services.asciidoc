@@ -17,7 +17,7 @@ Using a service
 
 With a _service_ you can access and manipulate data in a MySQL database in an easy manner. Before you can use the _service_, you have to create a table in the database and provide the _service_ some infos about this table.
 
-1. Open `makeup/services/your_service.php` and change it accordingly: + 
+1. Open `makeup/services/yourservice.php` and change it accordingly: + 
 + 
 [source,groovy]
 ----
