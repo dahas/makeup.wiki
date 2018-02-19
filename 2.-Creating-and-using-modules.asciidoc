@@ -21,7 +21,7 @@ position = 100
 text = "Your great Module!"
 ----
 + 
-When you reload your web browser you´ll notice that the menu has a new item. This makes your module accessible like a regular webpage.
+When you reload your web browser you´ll notice that the menu has a new item. So your module is now accessible like a regular webpage.
 
 Components of a module
 ----------------------
