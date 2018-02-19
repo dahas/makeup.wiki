@@ -27,12 +27,12 @@ Key,Default,Type,Global,Description
 [options="header",cols="<,<,<,<,<"]
 |======================================================
 Key,Default,Type,Global,Description
-**position**,"localhost",STRING,Yes,Order of the menu item (required).
-**text**,"root",STRING,Yes,Displayed text in the menu
+**position**,100,INT,Yes,"Order of the menu item (unique, required)."
+**text**,"",STRING,Yes,Displayed text in the menu
 **params**,"",STRING,Yes, Additional URI parameters.
 **submenu_of**,"",STRING,Yes,The menu item under which this module should be inserted.
-**separate**,"utf8",STRING,Yes,Adds a horizontal line before this item.
-**header**,"utf8",STRING,Yes,Adds a header between this item and the separator.
+**separate**,0,INT,Yes,Adds a horizontal line above the item.
+**header**,"",STRING,Yes,Adds a header between this item and the separator.
 |======================================================
 
 == [metatags]
