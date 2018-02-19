@@ -25,7 +25,7 @@ It is possible to use a module in two different ways:
 1. *Standalone* + 
 A standalone module runs in the browser by adding `?mod=your_module&nowrap` to the URL. The `nowrap` parameter avoids the modules template being displayed as a subset of the app. + 
 + 
-If you would add a new item to the navigation and add `?mod=your_module` to the href parameter, your module would be nothing else than a new page.
+If you would add a new item to the navigation and add `?mod=your_module` to the href parameter, your module would be a subset of the app and its behaviour would be like a single webpage.
 
 2. *As an extension* + 
 You can extend modules with as many other modules as you like. Just instantiate an extending module inside the `build()` method of the current module and render it: + 
