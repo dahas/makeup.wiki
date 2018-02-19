@@ -1,6 +1,6 @@
 == RQ
 
-The RQ class ensures that the values transmitted in forms or by query-string are clean and secure.
+The RQ class ensures that the values transmitted in forms or by query-string are clean and secure. Use it instead of the superglobals to protect your application from cross side scripting.
 
 1. Included the RQ class in your modules like this: + 
 + 
