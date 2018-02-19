@@ -22,7 +22,7 @@ charset = "utf8"
 Connect the controller with the database
 ----------------------------------------
 
-TIP: This section is for complete understanding only. The recommended way to use the database is described in https://github.com/dahas/makeup/wiki/4.-Creating-and-using-services[Creating and using services].
+TIP: This section is for complete understanding only. The recommended way to use the database is described in https://github.com/dahas/makeup2/wiki/4.-Creating-and-using-services[Creating and using services].
 
 1. Open the controller file of your module and include the database library: + 
 + 
