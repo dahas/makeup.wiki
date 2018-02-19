@@ -43,7 +43,7 @@ CRUD functions
 
 *Read a collection*
 
-1. Before iterating through a recordset, the data must have been read. + 
+1. Before iterating through a recordset, the data must have been read. Paste this line in the `build()` method of your controller. + 
 + 
 [source,groovy]
 ----
@@ -78,7 +78,7 @@ $item = $this->YourService->getByKey("age", 27);
 
 *Create a new item*
 
-- You add a new item to the collection and store it in the database with the `create()` method. The methode expects the values as arguments in the order of the columns as configured and without the unique id: + 
+- You add a new item to the collection and store it in the database with the `create()` method. The method expects the values as arguments in the order of the columns as configured and without the unique id: + 
 + 
 [source,groovy]
 ----
@@ -87,7 +87,7 @@ $Item = $this->YourService->create("Kimberly McGrath", 19, "Dublin", "Ireland");
 
 *Update an existing item*
 
-- You modify properties of an item with the setProperty() methode. To store those modifications permanently in the database use `update()`: + 
+- You modify properties of an item with the setProperty() method. To store those modifications permanently in the database use `update()`: + 
 + 
 [source,groovy]
 ----
@@ -99,7 +99,7 @@ $Item->update();
 
 *Delete an item*
 
-- You delete an item with the `delete()` methode: + 
+- You delete an item with the `delete()` method: + 
 + 
 [source,groovy]
 ----
