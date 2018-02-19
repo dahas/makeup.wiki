@@ -41,7 +41,7 @@ Usually you would assign the rendered result to a marker in the template. Read a
 Tasks
 -----
 
-In addition to the rendering of HTML with the `build()` method, other functions can be settled with modules as well. These additional methods are called *tasks*. A task is perfect to request asynchronous data from a specific module in the web browser.
+In addition to the rendering of HTML with the `build()` method, other functions can be settled with modules as well. These additional public methods are called *tasks*. A task is perfect to request asynchronous data from a specific module in the web browser.
 
 [source,groovy]
 ----
