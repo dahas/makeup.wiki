@@ -9,16 +9,18 @@ $title = Config::get("page_settings", "title");
 
 == The ini file
 
-The app and every module have their own configuration ini file. All configuration settings of a modules ini file override those of the apps ini, provided that the parameters in both files are identical.
+The app and every module have their own configuration ini file. All configuration settings of a modules ini file override those of the apps ini, provided that the parameters in both files are identical. 
+
+Non global settings are available only in the app.
 
 === [app_settings]
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Default,Type,Global,Description
-**default_module**,"home",STRING,No,Rendered module when parameter `mod` is empty.
-**dev_mode**,1,INT,No,Enables the debug panel.
+Key, Default, Type, Global, Description
+**default_module**, "home", STRING, No, Rendered module when parameter `mod` is empty.
+**dev_mode**, 1, INT, No, Enables the debug panel.
 |======================================================
 
 === [page_settings]
