@@ -1,6 +1,14 @@
+== Get a configuration setting
+
+With the following method you can a setting from the configuration file:
+
+Config::get("page_settings", "title");
+
+== Ini settings
+
 The app and every module have their own configuration ini file. All configuration settings of a modules ini file override those of the apps ini, provided that the parameters in both files are identical.
 
-== [app_settings]
+=== [app_settings]
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
@@ -10,7 +18,7 @@ Key,Default,Type,Global,Description
 **dev_mode**,1,INT,No,Enables the debug panel.
 |======================================================
 
-== [page_settings]
+=== [page_settings]
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
@@ -21,7 +29,7 @@ Key,Default,Type,Global,Description
 **protected**,0,INT,Yes,If 1 user must be signed in.
 |======================================================
 
-== [menu]
+=== [menu]
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
@@ -35,7 +43,7 @@ Key,Default,Type,Global,Description
 **header**,"",STRING,Yes,Adds a header between this item and the separator.
 |======================================================
 
-== [metatags]
+=== [metatags]
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
@@ -49,7 +57,7 @@ Key,Default,Type,Global,Description
 **robots**,"index, follow",STRING,Yes,
 |======================================================
 
-== [meta_http_equiv]
+=== [meta_http_equiv]
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
@@ -59,7 +67,7 @@ Key,Default,Type,Global,Description
 **content-language**,"en",STRING,Yes,
 |======================================================
 
-== [additional_css_files]
+=== [additional_css_files]
 
 Additional stylesheets must reside in `public/resources/css` folder
 
@@ -71,7 +79,7 @@ Key,Default,Type,Global,Description
 **print[]**,"",ARRAY,Yes,Stylesheets for print version
 |======================================================
 
-== [additional_js_files_head]
+=== [additional_js_files_head]
 
 JavaScript files that are added to the heade section. Additional stylesheets must reside in `public/resources/js` folder.
 
@@ -82,7 +90,7 @@ Key,Default,Type,Global,Description
 **js[]**,"",ARRAY,Yes,Additional JavaScript files
 |======================================================
 
-== [additional_js_files_body]
+=== [additional_js_files_body]
 
 JavaScript files that are added to the body section (before closing body tag). Additional stylesheets must reside in `public/resources/js` folder.
 
@@ -93,7 +101,7 @@ Key,Default,Type,Global,Description
 **js[]**,"",ARRAY,Yes,Additional JavaScript files
 |======================================================
 
-== [database]
+=== [database]
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
