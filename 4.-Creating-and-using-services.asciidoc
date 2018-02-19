@@ -1,4 +1,4 @@
-A _service_ requires a MySQL database. If you have not yet configured *makeUp* for the usage of a database, you should read the chapter _Connecting the database_ first.
+A _service_ requires a MySQL database. If you have not yet configured *makeUp* for the usage of a database, you should read the chapter https://github.com/dahas/makeup2/wiki/3.-Connecting-the-database[Connecting the database] first.
 
 Create a service with the CLI
 ----------------------------
