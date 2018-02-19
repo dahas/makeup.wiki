@@ -72,7 +72,7 @@ while ($record = $recordset->next()) {
 Update a record
 ---------------
 
-1. This example shows how you use the `update()` method to update a specific record: + 
+1. This example shows how you use the `update()` method to update a specific record. (Protects the database from SQL injections): + 
 + 
 [source,groovy]
 ----
@@ -88,7 +88,7 @@ Check the _API Documentation_ to learn more about the `update()` method.
 Create a record
 ---------------
 
-1. This example shows how you use the `insert()` method to create a new record: + 
+1. This example shows how you use the `insert()` method to create a new record. (Protects the database from SQL injections): + 
 + 
 [source,groovy]
 ----
