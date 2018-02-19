@@ -36,7 +36,7 @@ If you look in the app folder and its controller file, you will notice that the 
 It is possible to use a module in two different ways: 
 
 1. *Standalone* + 
-A standalone module runs in the browser by adding `?mod=your_module&nowrap` to the URL. The `nowrap` parameter avoids the modules template being displayed as a subset of the app. + 
+A standalone module runs in the browser by adding `?mod=your_module&nowrap=1` to the URL. The `nowrap` parameter avoids the modules template being displayed as a subset of the app. + 
 + 
 If you would add a new item to the navigation and add `?mod=your_module` to the href parameter, your module would be a subset of the app and its behaviour would be like a single webpage.
 
