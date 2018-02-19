@@ -43,7 +43,7 @@ CRUD functions
 
 *Read a collection*
 
-1. Before iterating through a recordset, the data must have been read. Paste this line in the `build()` method of your controller. + 
+1. Before iterating through a recordset, the data must have been read. Copy and paste this line into the `build()` method of your controller. + 
 + 
 [source,groovy]
 ----
