@@ -13,12 +13,12 @@ $ php makeup/cli.phar --create-module YourModule
 Components of a module
 ----------------------
 
-A module at least consists of an INI configuration file, an HTML template and a PHP controller. Usually additional files (e.g. JavaScripts, CSS files, Images, etc.) are needed for output in the frontend. These files are stored in the res folder.
+A module at least consists of an INI configuration file, an HTML template and a PHP controller. Sometimes a module requires additional files (e.g. JavaScripts, CSS files, Images, etc.). Place these files in the secific folder under `public/resources`.
 
 Using a module
 --------------
 
-If you look in the app folder and its controller file, you will notice that the app itself is just a module. In fact, every module has the power to behave like a standalone application, with a completely independent template. But for the most purposes it's best if the app is the main module with the basic template.
+If you look in the app folder and its controller file, you will notice that the app itself is just a module. In fact, every module has the power to behave like a standalone application, with a completely independent template. But for the most purposes it's best practice to let the app be the main module with the basic template.
 
 It is possible to use a module in two different ways: 
 
