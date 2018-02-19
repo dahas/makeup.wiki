@@ -36,9 +36,7 @@ If you look in the app folder and its controller file, you will notice that the 
 It is possible to use a module in two different ways: 
 
 1. *Standalone* + 
-A standalone module runs in the browser by adding `?mod=your_module&nowrap=1` to the URL. The `nowrap` parameter avoids the modules template being displayed as a subset of the app. + 
-+ 
-If you would add a new item to the navigation and add `?mod=your_module` to the href parameter, your module would be a subset of the app and its behaviour would be like a single webpage.
+A standalone module runs in the browser by adding `?mod=your_module&nowrap=1` to the URL. The `nowrap` parameter avoids the modules template being displayed as a subset of the app.
 
 2. *As an extension* + 
 You can extend modules with as many other modules as you like. Just instantiate an extending module inside the `build()` method of the current module and render it: + 
@@ -54,7 +52,7 @@ Usually you would assign the rendered result to a marker in the template. Read a
 Tasks
 -----
 
-In addition to the rendering of HTML with the `build()` method, other functions can be settled with modules as well. These additional public methods are called *tasks*. Tasks are perfect to perform asynchronous requests in a module.
+Public methods of a module are the so called *tasks*. Tasks are perfect for all kind of stuff, but especially to perform asynchronous requests of a module. 
 
 [source,groovy]
 ----
