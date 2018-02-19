@@ -1,5 +1,4 @@
-RQ
---
+== RQ
 
 The RQ class ensures that the values transmitted in forms or by query-string are clean and secure.
 
@@ -24,4 +23,16 @@ RQ::GET("param");  // "Hello"
 [source,groovy]
 ----
 RQ::POST("field1");
+----
+
+== Reserved names
+
+Apart from the following names you can name your parameters whatever you like: + 
++ 
+[source,groovy]
+----
+RQ::GET("mod");    // Reserved for the name of the module to be rendered. (STRING)
+RQ::GET("task");   // Reserved for the task to be executed. (STRING)
+RQ::GET("nowrap"); // Reserved to avoid wrapping. (INT, 0 or 1, default 0)
+RQ::GET("wrap");   // Reserved to force wrapping. (INT, 0 or 1, default 0)
 ----
