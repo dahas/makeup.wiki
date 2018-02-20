@@ -4,7 +4,7 @@ You can download *makeUp 2.0* as a ZIP file from https://github.com/dahas/makeup
 
 == Clone
 
-Alternatively you can make a clone of its sources:
+Alternatively you can clone its sources into the root directory:
 [source,groovy]
 ----
 $ git clone https://github.com/dahas/makeup2.git
