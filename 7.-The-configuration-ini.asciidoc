@@ -24,6 +24,15 @@ Key, Default, Type, Global, Description
 **url_rewriting**, 1, INT, No, Searchengine friendly URLs
 |======================================================
 
+=== [mod_settings]
+
+[grid="rows",format="csv"]
+[options="header",cols="<,<,<,<,<"]
+|======================================================
+Key, Default, Type, Global, Description
+**type**, "PAGE", STRING, No, Set to "MENU" if module is only an anchor for a drop-down without content.
+|======================================================
+
 === [page_settings]
 
 [grid="rows",format="csv"]
