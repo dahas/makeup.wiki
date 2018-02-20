@@ -21,6 +21,7 @@ Non global settings are available only in the apps ini.
 Key, Default, Type, Global, Description
 **default_module**, "home", STRING, No, Rendered module when parameter `mod` is empty.
 **dev_mode**, 1, INT, No, Enables the debug panel.
+**url_rewriting**, 1, INT, No, Searchengine friendly URLs
 |======================================================
 
 === [page_settings]
@@ -74,7 +75,7 @@ Key,Default,Type,Global,Description
 
 === [additional_css_files]
 
-Additional stylesheets must reside in `public/resources/css` folder
+Additional stylesheets must reside in `public/resources/css` folder. Enter the filename without the path.
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
@@ -86,7 +87,7 @@ Key,Default,Type,Global,Description
 
 === [additional_js_files_head]
 
-JavaScript files that are added to the heade section. Additional stylesheets must reside in `public/resources/js` folder.
+JavaScript files that are added to the heade section. Additional stylesheets must reside in `public/resources/js` folder. Enter the filename without the path.
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
@@ -97,7 +98,7 @@ Key,Default,Type,Global,Description
 
 === [additional_js_files_body]
 
-JavaScript files that are added to the body section (before closing body tag). Additional stylesheets must reside in `public/resources/js` folder.
+JavaScript files that are added to the body section (before closing body tag). Additional stylesheets must reside in `public/resources/js` folder. Enter the filename without the path.
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
