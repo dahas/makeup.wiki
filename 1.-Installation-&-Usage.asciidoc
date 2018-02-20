@@ -17,6 +17,12 @@ $ git clone https://github.com/dahas/makeup2.git
 [source,groovy]
 ----
 $ cd makeup
+$ composer install
+----
+TIP: If you don´t have composer installed, you can use the phar file: 
++ 
+[source,groovy]
+----
 $ php composer.phar install
 ----
 
@@ -25,7 +31,7 @@ $ php composer.phar install
 [source,groovy]
 ----
 $ cd ../public
-$ php composer.phar install
+$ composer install
 ----
 
 1. Set up your webserver to serve from the public directory. Here is an example of an Apache on Ubuntu: + 
