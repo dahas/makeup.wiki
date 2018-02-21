@@ -20,7 +20,7 @@ These settings affect the whole application. They can only be set in the `app.in
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key, Default, Type, Description
+Key, Values, Default, Type, Description
 **default_module**, "home", STRING, Rendered module when parameter `mod` is empty.
 **dev_mode**, 1, INT, Enables the debug panel.
 **url_rewriting**, 1, INT, Searchengine friendly URLs
@@ -33,7 +33,7 @@ These settings affect the module in which ini file they are set.
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key, Default, Type, Description
+Key, Values, Default, Type, Description
 **type**, "PAGE", STRING, Set to "MENU" if module is only an anchor for a drop-down without content.
 |======================================================
 
@@ -42,7 +42,7 @@ Key, Default, Type, Description
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Default,Type,Global,Description
+Key,Values,Default,Type,Global,Description
 **html_lang**,"en",STRING,HTML language definition.
 **title**,"",STRING,Content of the title tag.
 **protected**,0,INT,If 1 user must be signed in.
@@ -53,7 +53,7 @@ Key,Default,Type,Global,Description
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Default,Type,Global,Description
+Key,Values,Default,Type,Global,Description
 **position**,100,INT,"Order of the menu item (unique, required)."
 **text**,"",STRING,Displayed text in the menu
 **params**,"",STRING, Additional URI parameters.
@@ -67,7 +67,7 @@ Key,Default,Type,Global,Description
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Default,Type,Global,Description
+Key,Values,Default,Type,Global,Description
 **charset**,"utf-8",STRING,
 **viewport**,"width=device-width, initial-scale=1",STRING,
 **description**,"",STRING,
@@ -81,7 +81,7 @@ Key,Default,Type,Global,Description
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Default,Type,Global,Description
+Key,Values,Default,Type,Global,Description
 **X-UA-Compatible**,"IE=edge",STRING,
 **content-language**,"en",STRING,
 |======================================================
@@ -93,7 +93,7 @@ Additional stylesheets must reside in `public/resources/css` folder. Enter the f
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Default,Type,Global,Description
+Key,Values,Default,Type,Global,Description
 **screen[]**,"",ARRAY,Additional stylesheets
 **print[]**,"",ARRAY,Stylesheets for print version
 |======================================================
@@ -105,7 +105,7 @@ JavaScript files that are added to the heade section. Additional stylesheets mus
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Default,Type,Global,Description
+Key,Values,Default,Type,Global,Description
 **js[]**,"",ARRAY,Additional JavaScript files
 |======================================================
 
@@ -116,7 +116,7 @@ JavaScript files that are added to the body section (before closing body tag). A
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Default,Type,Global,Description
+Key,Values,Default,Type,Global,Description
 **js[]**,"",ARRAY,Additional JavaScript files
 |======================================================
 
@@ -125,7 +125,7 @@ Key,Default,Type,Global,Description
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key,Default,Type,Global,Description
+Key,Values,Default,Type,Global,Description
 **host**,"localhost",STRING,Database host
 **username**,"root",STRING,
 **password**,"",STRING,
