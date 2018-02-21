@@ -20,10 +20,10 @@ These settings affect the whole application. They can only be set in the `app.in
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key, Default, Type, Global, Description
-**default_module**, "home", STRING, No, Rendered module when parameter `mod` is empty.
-**dev_mode**, 1, INT, No, Enables the debug panel.
-**url_rewriting**, 1, INT, No, Searchengine friendly URLs
+Key, Default, Type, Description
+**default_module**, "home", STRING, Rendered module when parameter `mod` is empty.
+**dev_mode**, 1, INT, Enables the debug panel.
+**url_rewriting**, 1, INT, Searchengine friendly URLs
 |======================================================
 
 === [mod_settings]
@@ -33,8 +33,8 @@ These settings affect the module in which ini file they are set.
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
-Key, Default, Type, Global, Description
-**type**, "PAGE", STRING, No, Set to "MENU" if module is only an anchor for a drop-down without content.
+Key, Default, Type, Description
+**type**, "PAGE", STRING, Set to "MENU" if module is only an anchor for a drop-down without content.
 |======================================================
 
 === [page_settings]
@@ -43,9 +43,9 @@ Key, Default, Type, Global, Description
 [options="header",cols="<,<,<,<,<"]
 |======================================================
 Key,Default,Type,Global,Description
-**html_lang**,"en",STRING,Yes,HTML language definition.
-**title**,"",STRING,Yes,Content of the title tag.
-**protected**,0,INT,Yes,If 1 user must be signed in.
+**html_lang**,"en",STRING,HTML language definition.
+**title**,"",STRING,Content of the title tag.
+**protected**,0,INT,If 1 user must be signed in.
 |======================================================
 
 === [menu]
@@ -54,12 +54,12 @@ Key,Default,Type,Global,Description
 [options="header",cols="<,<,<,<,<"]
 |======================================================
 Key,Default,Type,Global,Description
-**position**,100,INT,Yes,"Order of the menu item (unique, required)."
-**text**,"",STRING,Yes,Displayed text in the menu
-**params**,"",STRING,Yes, Additional URI parameters.
-**submenu_of**,"",STRING,Yes,The menu item under which this module should be inserted.
-**separate**,0,INT,Yes,Adds a horizontal line above the item.
-**header**,"",STRING,Yes,Adds a header between this item and the separator.
+**position**,100,INT,"Order of the menu item (unique, required)."
+**text**,"",STRING,Displayed text in the menu
+**params**,"",STRING, Additional URI parameters.
+**submenu_of**,"",STRING,The menu item under which this module should be inserted.
+**separate**,0,INT,Adds a horizontal line above the item.
+**header**,"",STRING,Adds a header between this item and the separator.
 |======================================================
 
 === [metatags]
@@ -68,12 +68,12 @@ Key,Default,Type,Global,Description
 [options="header",cols="<,<,<,<,<"]
 |======================================================
 Key,Default,Type,Global,Description
-**charset**,"utf-8",STRING,Yes,
-**viewport**,"width=device-width, initial-scale=1",STRING,Yes,
-**description**,"",STRING,Yes,
-**keywords**,"",STRING,Yes,
-**author**,"",STRING,Yes,
-**robots**,"index, follow",STRING,Yes,
+**charset**,"utf-8",STRING,
+**viewport**,"width=device-width, initial-scale=1",STRING,
+**description**,"",STRING,
+**keywords**,"",STRING,
+**author**,"",STRING,
+**robots**,"index, follow",STRING,
 |======================================================
 
 === [meta_http_equiv]
@@ -82,8 +82,8 @@ Key,Default,Type,Global,Description
 [options="header",cols="<,<,<,<,<"]
 |======================================================
 Key,Default,Type,Global,Description
-**X-UA-Compatible**,"IE=edge",STRING,Yes,
-**content-language**,"en",STRING,Yes,
+**X-UA-Compatible**,"IE=edge",STRING,
+**content-language**,"en",STRING,
 |======================================================
 
 === [additional_css_files]
@@ -94,8 +94,8 @@ Additional stylesheets must reside in `public/resources/css` folder. Enter the f
 [options="header",cols="<,<,<,<,<"]
 |======================================================
 Key,Default,Type,Global,Description
-**screen[]**,"",ARRAY,Yes,Additional stylesheets
-**print[]**,"",ARRAY,Yes,Stylesheets for print version
+**screen[]**,"",ARRAY,Additional stylesheets
+**print[]**,"",ARRAY,Stylesheets for print version
 |======================================================
 
 === [additional_js_files_head]
@@ -106,7 +106,7 @@ JavaScript files that are added to the heade section. Additional stylesheets mus
 [options="header",cols="<,<,<,<,<"]
 |======================================================
 Key,Default,Type,Global,Description
-**js[]**,"",ARRAY,Yes,Additional JavaScript files
+**js[]**,"",ARRAY,Additional JavaScript files
 |======================================================
 
 === [additional_js_files_body]
@@ -117,7 +117,7 @@ JavaScript files that are added to the body section (before closing body tag). A
 [options="header",cols="<,<,<,<,<"]
 |======================================================
 Key,Default,Type,Global,Description
-**js[]**,"",ARRAY,Yes,Additional JavaScript files
+**js[]**,"",ARRAY,Additional JavaScript files
 |======================================================
 
 === [database]
@@ -126,9 +126,9 @@ Key,Default,Type,Global,Description
 [options="header",cols="<,<,<,<,<"]
 |======================================================
 Key,Default,Type,Global,Description
-**host**,"localhost",STRING,Yes,Database host
-**username**,"root",STRING,Yes,
-**password**,"",STRING,Yes,
-**db_name **,"",STRING,Yes,Name of the database
-**charset**,"utf8",STRING,Yes,Encoding
+**host**,"localhost",STRING,Database host
+**username**,"root",STRING,
+**password**,"",STRING,
+**db_name **,"",STRING,Name of the database
+**charset**,"utf8",STRING,Encoding
 |======================================================
