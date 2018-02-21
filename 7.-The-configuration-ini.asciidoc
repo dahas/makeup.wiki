@@ -15,6 +15,8 @@ Non global settings are available only in the apps ini.
 
 === [app_settings]
 
+These settings affect the whole application. They can only be set in the `app.ini`.
+
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
 |======================================================
@@ -25,6 +27,8 @@ Key, Default, Type, Global, Description
 |======================================================
 
 === [mod_settings]
+
+These settings affect the module in which ini file they are set.
 
 [grid="rows",format="csv"]
 [options="header",cols="<,<,<,<,<"]
