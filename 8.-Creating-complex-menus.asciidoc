@@ -1,0 +1,71 @@
+== Extend the main menu
+
+To let a module appear as an item in the main menu, all you have to do is to set a unique number for its position and a text:
+
+[source,groovy]
+----
+; Module "your_module"
+
+[menu]
+position = 70
+text = "Your great module!"
+----
+
+== Create a submenu
+
+If you want to create a submenu for a menu item, do the following:
+
+[source,groovy]
+----
+; Module "your_submodule_a"
+
+[menu]
+position = 710
+text = "This is the first sub item"
+submenu_of: "your_module"
+----
+
+[source,groovy]
+----
+; Module "your_submodule_b"
+
+[menu]
+position = 720
+text = "This is the second sub item"
+submenu_of: "your_module"
+----
+
+TIP: It´s best practice to use the first digit of the main items position to track the relation and use a count in tens for the subitems position.
+
+There are no hierarchical limits when building a complex menu. This means that each submenu item can have its own submenu.
+
+== Adding a header to a submenu
+
+Add a header with the `header` parameter. The header appears above the item in which module you defined it:
+
+[source,groovy]
+----
+; Module "your_submodule_a"
+
+[menu]
+position = 710
+text = "This is the first sub item"
+header: "This is a header"
+submenu_of: "your_module"
+----
+
+== Splitting a submenu into sections
+
+Add a separator with the `separate` parameter. A horizontal line appears above the item in which module you defined it:
+
+[source,groovy]
+----
+; Module "your_submodule_b"
+
+[menu]
+position = 720
+text = "This is the second sub item"
+separate: 1
+submenu_of: "your_module"
+----
+
