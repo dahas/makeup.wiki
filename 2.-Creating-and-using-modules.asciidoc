@@ -38,7 +38,7 @@ If you look in the app folder and its controller file, you will notice that the 
 It is possible to use a module in two different ways: 
 
 1. *Standalone* + 
-A standalone module runs in the browser by adding `?mod=your_module&nowrap=1` to the URL. The `nowrap` parameter avoids the module being rendered as a subset of the app.
+A standalone module runs in the browser by adding `/your_module.html&nowrap=1` to the URL. The `nowrap` parameter avoids the module being rendered as a subset of the app.
 
 2. *As an extension* + 
 You can extend modules with as many other modules as you like. Just instantiate an extending module inside the `build()` method of the current module and render it: + 
@@ -74,7 +74,7 @@ public function yourTask()
 Tasks can be executed in two different ways: 
 
 1. *In the front-end* + 
-A task will be executed in the browser by adding `?mod=your_module&task=yourTask` to the URL. What ever a task will return (e.g. JSON), it won´t be wrapped in the apps template.
+A task will be executed in the browser by adding `/your_module.html&task=yourTask` to the URL. What ever a task will return (e.g. JSON), it won´t be wrapped in the apps template.
 
 2. *In the back-end* + 
 Just instantiate your module in another module and call the method of the task: + 
