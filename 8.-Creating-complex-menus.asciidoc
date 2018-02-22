@@ -75,7 +75,7 @@ Sometimes you may want a menu item just act like an anchor for a submenu. So wha
 
 [source,groovy]
 ----
-ffff
+$ php makeup/cli.phar --create-module YourModuleB MENU
 ----
 
 [source,groovy]
