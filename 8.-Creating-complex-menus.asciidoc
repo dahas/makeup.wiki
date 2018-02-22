@@ -71,12 +71,7 @@ submenu_of: "your_module"
 
 == "No content" items
 
-Sometimes you may want a menu item just act like an anchor for a submenu. So what you require is a module that doesn´t need any content itself. Therefor you can either change the `type` in the `mod_settings` to MENU or you create a module of type MENU like this:
-
-[source,groovy]
-----
-$ php makeup/cli.phar --create-module YourModuleB MENU
-----
+Sometimes you may want a menu item just act like an anchor for a submenu. So what you require is a module that doesn´t need any content itself. Therefor you can either change the `type` in the `mod_settings` to MENU ...
 
 [source,groovy]
 ----
@@ -90,6 +85,13 @@ position = 720
 text = "This is the second sub item"
 separate: 1
 submenu_of: "your_module"
+----
+
+or you create a module of type MENU like this:
+
+[source,groovy]
+----
+$ php makeup/cli.phar --create-module YourModuleB MENU
 ----
 
 The difference between the MENU type and the PAGE type is, that items of type MENU do not have the _Open_ option as first entry in the submenu.
