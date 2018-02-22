@@ -10,7 +10,7 @@ $ php makeup/cli.phar --create-module YourModule
 
 1. Check the info in the terminal. All files and folders must have been successfully created.
 
-1. Open your app in the browser and add `?mod=your_module` to the URL to check if it´s working correctly.
+1. Open your app in the browser and add `/your_module.html` to the URL to check if it´s working correctly.
 
 1. Back in your IDE open the config file of your module which you´ll find here: `makeup/modules/your_module/config/your_module.ini`. Change the menu section like shown below: + 
 + 
