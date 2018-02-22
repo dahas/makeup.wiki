@@ -92,4 +92,4 @@ separate: 1
 submenu_of: "your_module"
 ----
 
-The difference to the PAGE type is, that these menu items do not have the _Open_ option as first entry in the submenu.
+The difference between the MENU type and the PAGE type is, that items of type MENU do not have the _Open_ option as first entry in the submenu.
