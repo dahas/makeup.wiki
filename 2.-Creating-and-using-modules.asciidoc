@@ -74,7 +74,7 @@ public function yourTask()
 Tasks can be executed in two different ways: 
 
 1. *In the front-end* + 
-A task will be executed in the browser by adding `/your_module.html&task=yourTask` to the URL. What ever a task will return (e.g. JSON), it won´t be wrapped in the apps template.
+A task will be executed in the browser by adding `/your_module/yourTask/` to the URL. What ever a task will return (e.g. JSON), it won´t be wrapped in the apps template.
 
 2. *In the back-end* + 
 Just instantiate your module in another module and call the method of the task: + 
