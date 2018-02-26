@@ -11,6 +11,20 @@ position = 70
 text = "Your great module!"
 ----
 
+== Add an icon to a menu item
+
+The icons from *Iconico* are included in *makeUp*. Just supply the name of the icon. (See also: https://useiconic.com/open#icons):
+
+[source,groovy]
+----
+; Module "your_module"
+
+[menu]
+position = 70
+text = "Your great module!"
+icon = "cart"
+----
+
 == Create a submenu
 
 If you want to create a submenu for a menu item, do the following:
