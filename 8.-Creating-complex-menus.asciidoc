@@ -85,7 +85,7 @@ submenu_of: "your_module"
 
 == Anchor items
 
-Sometimes you may want a menu item just act like an anchor for a submenu. So you don´t need the "Open" option as first item in the drop-down. To achieve you can either change the `type` of an already existing module in the `mod_settings` to _MENU_ ...
+Sometimes you may want a menu item to just act like an anchor for a submenu. So you don´t need the "Open" option as first item in the drop-down. To achieve this you can either change the `type` of an already existing module in the `mod_settings` to _MENU_ ...
 
 [source,groovy]
 ----
@@ -100,4 +100,3 @@ or you create a special module of type _MENU_ like this:
 $ php makeup/cli.phar --create-module YourModuleB MENU
 ----
 
-The difference between the MENU type and the PAGE type is, that items of type MENU do not have the _Open_ option as first entry in the submenu.
