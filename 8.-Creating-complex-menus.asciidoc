@@ -51,7 +51,7 @@ submenu_of: "your_module"
 
 TIP: It´s best practice to use the first digit of the main items position to track the relation and use a count in tens for the subitems position.
 
-There are no hierarchical limits when building a complex menu. This means that each submenu item can have its own submenu. But this is not part of *Bootstrap* by defaault. So you have to include extra CSS for multilevel drop-down support.
+There are no hierarchical limits when building a complex menu. This means that each submenu item can have its own submenu. But this is not part of *Bootstrap* by default. So you have to include extra CSS for multilevel drop-down support.
 
 == Adding a header to a submenu
 
