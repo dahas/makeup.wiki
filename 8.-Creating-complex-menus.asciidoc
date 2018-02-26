@@ -85,7 +85,7 @@ submenu_of: "your_module"
 
 == Anchor items
 
-Sometimes you may want a menu item just act like an anchor for a submenu. So what you require is a module that doesn´t need any content itself. Therefor you can either change the `type` in the `mod_settings` to MENU ...
+Sometimes you may want a menu item just act like an anchor for a submenu. So you don´t need the "Open" option as first item in the drop-down. To achieve you can either change the `type` of an already existing module in the `mod_settings` to _MENU_ ...
 
 [source,groovy]
 ----
@@ -93,7 +93,7 @@ Sometimes you may want a menu item just act like an anchor for a submenu. So wha
 type = "MENU"
 ----
 
-or you create a module of type MENU like this:
+or you create a special module of type _MENU_ like this:
 
 [source,groovy]
 ----
