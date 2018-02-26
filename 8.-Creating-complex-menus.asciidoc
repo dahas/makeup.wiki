@@ -22,7 +22,7 @@ The icons from *Iconico* are included in *makeUp*. Just supply the name of the i
 [menu]
 position = 70
 text = "Your great module!"
-icon = "cart"
+icon = "thumb-up"
 ----
 
 == Create a submenu
