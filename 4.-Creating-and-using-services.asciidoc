@@ -66,14 +66,14 @@ while ($Item = $this->YourService->next()) {
 + 
 [source,groovy]
 ----
-$item = $this->YourService->getByUniqueId(3); 
+$Item = $this->YourService->getByUniqueId(3); 
 ----
 
 - The `getByKey()` method returns a specific record as an object. It expects a column as the first parameter and a value as the second. If the given key isn´t unique and more than one record is in the set, only the first one will be returned: + 
 + 
 [source,groovy]
 ----
-$item = $this->YourService->getByKey("age", 27); 
+$Item = $this->YourService->getByKey("age", 27); 
 ----
 
 *Create a new item*
