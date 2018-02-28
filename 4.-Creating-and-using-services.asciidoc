@@ -92,7 +92,7 @@ $Item = $this->YourService->create("Kimberly McGrath", 19, "Dublin", "Ireland");
 [source,groovy]
 ----
 $Item = $this->YourService->getByUniqueId(4);
-if ($item) {
+if ($Item) {
     $Item->setProperty("city", "Marsailles");  // With `setProperty()` you modify the value of a specific column.
     $Item->setProperty("country", "France");
     $Item->update();
@@ -106,7 +106,7 @@ if ($item) {
 [source,groovy]
 ----
 $Item = $this->YourService->getByKey("uid", 5);
-if ($item) {
+if ($Item) {
     $Item->delete();
 }
 ----
