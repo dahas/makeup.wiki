@@ -93,7 +93,7 @@ $Item = $this->YourService->create("Kimberly McGrath", 19, "Dublin", "Ireland");
 ----
 $Item = $this->YourService->getByUniqueId(4);
 if ($item) {
-    $Item->setProperty("city", "Marsailles");  // With `setProperty()` you modify the value of a specific item.
+    $Item->setProperty("city", "Marsailles");  // With `setProperty()` you modify the value of a specific column.
     $Item->setProperty("country", "France");
     $Item->update();
 } 
