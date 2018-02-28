@@ -1,10 +1,10 @@
 == Extend the main menu
 
-To let a module appear as an item in the main menu, all you have to do is to set a unique number for its position and a text:
+To let a module appear as an item in the main menu, all you have to do is to set a unique number for its position and a text in its config file:
 
 [source,groovy]
 ----
-; Module "your_module"
+; your_module.ini
 
 [menu]
 position = 70
@@ -17,7 +17,7 @@ The icons from *Iconico* are included in *makeUp*. Just supply the name of the i
 
 [source,groovy]
 ----
-; Module "your_module"
+; your_module.ini
 
 [menu]
 position = 70
@@ -31,7 +31,7 @@ If you want to create a submenu for a menu item, do the following:
 
 [source,groovy]
 ----
-; Module "your_submodule_a"
+; your_submodule_a.ini
 
 [menu]
 position = 710
@@ -41,7 +41,7 @@ submenu_of: "your_module"
 
 [source,groovy]
 ----
-; Module "your_submodule_b"
+; your_submodule_b.ini
 
 [menu]
 position = 720
@@ -59,7 +59,7 @@ Add a header with the `header` parameter. The header appears above the item in w
 
 [source,groovy]
 ----
-; Module "your_submodule_a"
+; your_submodule_a.ini
 
 [menu]
 position = 710
@@ -74,7 +74,7 @@ Add a separator with the `separate` parameter. A horizontal line appears above t
 
 [source,groovy]
 ----
-; Module "your_submodule_b"
+; your_submodule_b.ini
 
 [menu]
 position = 720
