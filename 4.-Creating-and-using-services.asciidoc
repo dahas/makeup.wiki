@@ -104,5 +104,7 @@ $Item->update();
 [source,groovy]
 ----
 $Item = $this->YourService->getByKey("uid", 5);
-$Item->delete(); 
+if ($item) {
+    $Item->delete();
+}
 ----
