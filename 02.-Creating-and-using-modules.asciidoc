@@ -10,7 +10,7 @@ $ php makeup/cli.phar --create-module YourModule
 
 1. Check the info in the terminal. All files and folders must have been successfully created.
 
-1. Open your app in the browser and add `/your_module.html` to the URL to check if it´s working correctly.
+1. Open your app in the browser and add `/your_module/` to the URL to check if it´s working correctly. E.g. `www.your_domain.tld/your_module/`
 
 1. Back in your IDE open the config file of your module which you´ll find here: `makeup/modules/your_module/config/your_module.ini`. Change the menu section like shown below: + 
 + 
@@ -38,7 +38,7 @@ If you look in the app folder and its controller file, you will notice that the 
 It is possible to use a module in two different ways: 
 
 1. *Standalone* + 
-A standalone module runs in the browser by adding `/your_module.html&nowrap=1` to the URL. The `nowrap` parameter avoids the module being rendered as a subset of the app.
+A standalone module runs in the browser by adding `/nowrap/your_module/` to the URL. The `nowrap` parameter avoids the module being rendered as a subset of the app. 
 
 2. *As an extension* + 
 You can extend modules with as many other modules as you like. Just instantiate an extending module inside the `build()` method of the current module and render it: + 
@@ -74,7 +74,7 @@ public function yourTask()
 Tasks can be executed in two different ways: 
 
 1. *In the front-end* + 
-A task will be executed in the browser by adding `/your_module/yourTask/` to the URL. What ever a task will return (e.g. JSON), it won´t be wrapped in the apps template.
+A task will be executed in the browser by adding `/nowrap/your_module/yourTask/` to the URL. If what your task returns will be wrapped in the apps template depends on the first entry of the route: you can choose between "wrap" or "nowrap". You must specify one of the two!
 
 2. *In the back-end* + 
 Just instantiate your module in another module and call the method of the task: + 
