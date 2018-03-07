@@ -36,19 +36,19 @@ Markers
 
 Markers are placeholders that will be replaced with dynamic content. 
 
-- You can shape markers as you like. Here are some suggestions: + 
-+ 
+You can shape markers as you like. Here are some suggestions:
+
 [source,groovy]
 ----
  ##MARKER##
  {{MARKER}}
  ***MARKER***
 ----
-+ 
+
 I recommend the double-hashtags, but it´s up to you. The decisive factor is that the marker matches its definition in the controller.
 
-- You assign content to the markers in the controllers `build()` method: + 
-+ 
+You assign content to the markers in the controllers `build()` method:
+
 [source,groovy]
 ----
 $m = [];
@@ -57,8 +57,8 @@ $m["##MARKER##"] = "You are beautiful!";
 $m["{{MARKER}}"] = "You are beautiful!";
 ----
 
-- The controller will render the markers when you inject them into the `parse()` method of the template object: + 
-+ 
+The controller will render the markers when you inject them into the `parse()` method of the template object:
+
 [source,groovy]
 ----
 return $this->getTemplate()->parse($m);
@@ -67,8 +67,8 @@ return $this->getTemplate()->parse($m);
 Slices
 ------
 
-- A slice is an HTML Snippet within a template. It is defined by two markers, one at the beginning and one at the end. Both markers are included in comments, so they do not interrupt the HTML. In order to distinguish slice markers from regular markers, I shaped the markers differently in this example: + 
-+ 
+A slice is an HTML Snippet within a template. It is defined by two markers, one at the beginning and one at the end. Both markers are included in comments, so they do not interrupt the HTML. In order to distinguish slice markers from regular markers, I shaped the markers differently in this example:
+
 [source,groovy]
 ----
 <!-- {{SLICE_ROWS}} begin -->
@@ -82,15 +82,15 @@ Slices
 <!-- {{SLICE_ROWS}} end -->
 ----
 
-- With the `getSlice()` method of the template object you create the slice object in the controller: + 
-+ 
+- With the `getSlice()` method of the template object you create the slice object in the controller:
+
 [source,groovy]
 ----
 $slice = $this->getTemplate()->getSlice("{{SLICE_ROWS}}");
 ----
-+ 
-- Then you render the slice and inject it to the template:
-+
+
+Then you render the slice and inject it to the template:
+
 [source,groovy]
 ----
 $s = [];
@@ -114,8 +114,8 @@ foreach ($Item = $this->YourService->next()) {
 return $this->getTemplate()->parse($m, $s);
 ----
 
-- An alternative way to work with slices is to outsource the HTML snippets to their own files and treat them like regular templates: + 
-+ 
+An alternative way to work with slices is to outsource the HTML snippets to their own files and treat them like regular templates:
+
 [source,groovy]
 ----
 <!-- Content of main template "your_module.html" -->
@@ -135,7 +135,7 @@ return $this->getTemplate()->parse($m, $s);
     </tbody>
 </table>
 ----
-+ 
+
 [source,groovy]
 ----
 <!-- Content of slice template "your_module.rows.html" -->
@@ -148,13 +148,13 @@ return $this->getTemplate()->parse($m, $s);
     <td>##COUNTRY##</td>
 </tr>
 ----
-+ 
+
 [source,groovy]
 ----
 // Create object of the slice template:
 $slice = $this->getTemplate("your_module.rows.html");
 ----
-+ 
+
 [source,groovy]
 ----
 $m = [];
