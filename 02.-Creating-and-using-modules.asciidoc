@@ -22,7 +22,7 @@ Create the module again. If it is still not working check if the readonly flag o
 phar.readonly = Off
 ----
 
-1. Open your app in the browser and add `/your_module/` to the URL to check if it´s working correctly. E.g. `www.your_domain.tld/your_module/`
+1. Open your app in the browser and add `/your_module/` to the URL to check if it´s working correctly. E.g. `http://localhost/your_module/`
 
 1. Back in your IDE open the config file of your module which you´ll find here: `makeup/modules/your_module/config/your_module.ini`. Change the menu section like shown below: + 
 + 
