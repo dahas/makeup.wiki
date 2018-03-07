@@ -25,7 +25,7 @@ public
 |-- resources
 ----
 
-The _customVariables.scss file is actually a copy of the one that comes with bootstrap. We make our modifications of the variables in this file. In the _custom.scss file we add our own styles or overwrite existing classes.
+The _customVariables.scss file is actually a copy of the one that comes with bootstrap. We make our modifications of the variables in this file. In the _custom.scss file we add our own styles or overwrite existing classes. The file bootstrap-sass-gen.scss is more or less the container. It is the one that imports the two files we were just talking about and will than be transformed into CSS. If we would create a third file, we would include it in this file, so it can be imported.
 
 == Adding the watcher
 
