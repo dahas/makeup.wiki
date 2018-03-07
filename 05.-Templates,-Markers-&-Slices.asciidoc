@@ -82,7 +82,7 @@ A slice is an HTML Snippet within a template. It is defined by two markers, one 
 <!-- {{SLICE_ROWS}} end -->
 ----
 
-- With the `getSlice()` method of the template object you create the slice object in the controller:
+With the `getSlice()` method of the template object you create the slice object in the controller:
 
 [source,groovy]
 ----
