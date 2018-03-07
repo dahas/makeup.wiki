@@ -8,9 +8,19 @@ Create a module with the CLI
 $ php makeup/cli.phar --create-module YourModule
 ----
 
-1. Check the info in the terminal. All files and folders must have been created successfully. + 
+1. Check the info in the terminal. If all files and folders have been created successfully your module has the following structure: + 
 + 
-If you notice errors it has probably to do with permissions. Remove the folder of the currently created module, set the appropriate permissions and create the module again. In case you are working on a Linux distribution run the following command: + 
+[source,groovy]
+----
+your_module
+|-- config
+|   |-- your_module.ini
+|-- controller
+|   |-- your_module.php
+|-- view
+|   |-- your_module.html
+----
+If you have noticed any errors it probably has to do with permissions. Remove the folder of the currently created module, set the appropriate permissions and create the module again. In case you are working on a Linux distribution run the following command: + 
 + 
 [source,groovy]
 ----
