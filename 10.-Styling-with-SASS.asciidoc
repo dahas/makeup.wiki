@@ -1,1 +1,39 @@
-To be done ...
+== SASS
+
+*makeUp 2.0* comes with the SASS version of Bootstrap 4. So make sure you have SASS installed:
+
+[source,groovy]
+----
+$ sass -v
+----
+
+If SASS is available you will see something like: _Sass 3.5.5 (Bleeding Edge)_
+
+== Customize Bootstrap
+
+If you do not know SASS yet, you should look out for a quick tutorial before going any further.
+
+To start customizing have a look into the public folder. And to be more specific: into the bootstrap-sass folder. There you´ll find currently three files:
+[source,groovy]
+----
+public
+|-- bootstrap-sass
+|   |-- _custom.scss
+|   |-- _customVariables.scss
+|   |-- bootstrap-sass-gen.scss
+|-- div
+|-- resources
+----
+
+The _customVariables.scss file is actually a copy of the one that comes with bootstrap. We make our modifications of the variables in this file. In the _custom.scss file we add our own styles or overwrite existing classes.
+
+== Adding the watcher
+
+So we do not have to generate the changes every time manually we add the watcher. The watcher tracks our changes and generates the valid css file automatically:
+
+[source,groovy]
+----
+$ sass --watch public/bootstrap-sass/bootstrap-sass-gen.scss:public/resources/css/bootstrap-sass-gen.css
+----
+
+That´s it!
