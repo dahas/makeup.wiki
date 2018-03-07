@@ -31,7 +31,7 @@ phar.readonly = Off
 [source,groovy]
 ----
 [menu]
-position = 100
+position = 20
 text = "Your great Module!"
 ----
 + 
