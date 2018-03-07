@@ -4,7 +4,7 @@
 
 *makeUp 2.0* as it comes is specifically designed to develop applications based on *Bootstrap 4* easily from the ground up. Maybe in a future update more frontend frameworks will be supported. For now, with a little tweaking, you can include any other frameworks on your own, if you like.
 
-Last but not least: The processing of the templates was inspired by the early TYPO3 framework of Kasper Skårhøj. Although it would be easy to include a modern template engine, I have taken over the basic functionality of the old TYPO3, because I always liked it.
+Last but not least: The processing of the templates was inspired by the early TYPO3 framework of Kasper Skårhøj. Although it would be easy to include a modern template engine, I have taken over the basic functionality of the old TYPO3, because I always liked it. But don´t get me wrong: It´s not a 1 to 1 copy! ;-)
 
 Read the https://github.com/dahas/makeup2/wiki/01.-Installation-&-Usage[Installation & Usage] guide before you continue.
 
