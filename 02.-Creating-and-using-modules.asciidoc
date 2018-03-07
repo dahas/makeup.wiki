@@ -8,13 +8,15 @@ Create a module with the CLI
 $ php makeup/cli.phar --create-module YourModule
 ----
 
-1. Check the info in the terminal. All files and folders must have been successfully created. If you notice errors it has probably to do with permissions. Remove the folder of the currently created module and run the following command: + 
+1. Check the info in the terminal. All files and folders must have been created successfully. + 
++ 
+If you notice errors it has probably to do with permissions. Remove the folder of the currently created module, set the appropriate permissions and create the module again. In case you are working on a Linux distribution run the following command: + 
 + 
 [source,groovy]
 ----
-$ sudo chmod 777 modules
+$ sudo chmod 777 makeup/modules/app/modules
 ----
-Create the module again. If it is still not working check if the readonly flag of the phar archives in your php.ini is turned off: + 
+If it is still not working check if the readonly flag for phar archives in your php.ini is uncommented and turned off: + 
 + 
 [source,groovy]
 ----
