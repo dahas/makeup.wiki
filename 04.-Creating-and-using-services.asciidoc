@@ -43,14 +43,14 @@ CRUD functions
 
 *Read a collection*
 
-1. Before iterating through a recordset, the data must have been read. Copy and paste this line into the `build()` method of your controller. + 
-+ 
+Before iterating through a recordset, the data must have been read. Copy and paste this line into the `build()` method of your controller.
+
 [source,groovy]
 ----
 $this->YourService->read(); 
 ----
-1. Now you can iterate using the `next()` method. + 
-+ 
+Now you can iterate using the `next()` method.
+
 [source,groovy]
 ----
 while ($Item = $this->YourService->next()) {
