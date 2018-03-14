@@ -62,15 +62,15 @@ while ($Item = $this->YourService->next()) {
 
 *Read a single item*
 
-- The `getByUniqueId()` method returns a specific record as an object. It expects the value of the unique column as parameter: + 
-+ 
+The `getByUniqueId()` method returns a specific record as an object. It expects the value of the unique column as parameter:
+
 [source,groovy]
 ----
 $Item = $this->YourService->getByUniqueId(3); 
 ----
 
-- The `getByKey()` method returns a specific record as an object. It expects a column as the first parameter and a value as the second. If the given key isn´t unique and more than one record is in the set, only the first one will be returned: + 
-+ 
+The `getByKey()` method returns a specific record as an object. It expects a column as the first parameter and a value as the second. If the given key isn´t unique and more than one record is in the set, only the first one will be returned: 
+
 [source,groovy]
 ----
 $Item = $this->YourService->getByKey("age", 27); 
@@ -78,8 +78,8 @@ $Item = $this->YourService->getByKey("age", 27);
 
 *Create a new item*
 
-- You add a new item to the collection and store it in the database with the `create()` method. The method expects the values as arguments in the order of the columns as configured and without the unique id: + 
-+ 
+You add a new item to the collection and store it in the database with the `create()` method. The method expects the values as arguments in the order of the columns as configured and without the unique id: 
+
 [source,groovy]
 ----
 $Item = $this->YourService->create("Kimberly McGrath", 19, "Dublin", "Ireland"); 
@@ -87,8 +87,8 @@ $Item = $this->YourService->create("Kimberly McGrath", 19, "Dublin", "Ireland");
 
 *Update an existing item*
 
-- You modify properties of an item with the setProperty() method. To store those modifications permanently in the database use `update()`: + 
-+ 
+You modify properties of an item with the setProperty() method. To store those modifications permanently in the database use `update()`:
+
 [source,groovy]
 ----
 $Item = $this->YourService->getByUniqueId(4);
@@ -101,8 +101,8 @@ if ($Item) {
 
 *Delete an item*
 
-- You delete an item with the `delete()` method: + 
-+ 
+You delete an item with the `delete()` method:
+
 [source,groovy]
 ----
 $Item = $this->YourService->getByKey("uid", 5);
