@@ -51,7 +51,7 @@ $recordset = $db->select([
 ]);
 ----
 + 
-Check the _API Documentation_ to learn more about the `select()` method.
+Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `select()` method.
 
 1. This is how you get the amount of rows in a recordset: + 
 + 
@@ -83,7 +83,7 @@ $db->update([
 ]);
 ----
 
-Check the _API Documentation_ to learn more about the `update()` method.
+Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `update()` method.
 
 Create a record
 ---------------
@@ -99,7 +99,7 @@ $db->insert([
 ]);
 ----
 
-Check the _API Documentation_ to learn more about the `insert()` method.
+Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `insert()` method.
 
 Delete a record
 ---------------
@@ -114,4 +114,4 @@ $this->DB->delete([
 ]);
 ----
 
-Check the _API Documentation_ to learn more about the `delete()` method.
+Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `delete()` method.
