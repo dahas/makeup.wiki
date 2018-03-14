@@ -72,8 +72,8 @@ while ($record = $recordset->next()) {
 Update a record
 ---------------
 
-1. This example shows how you use the `update()` method to update a specific record. (Protects the database from SQL injections): + 
-+ 
+This example shows how you use the `update()` method to update a specific record. (Protects the database from SQL injections):
+
 [source,groovy]
 ----
 $db->update([
@@ -82,14 +82,14 @@ $db->update([
     "where" => "uid=1"
 ]);
 ----
-+ 
+
 Check the _API Documentation_ to learn more about the `update()` method.
 
 Create a record
 ---------------
 
-1. This example shows how you use the `insert()` method to create a new record. (Protects the database from SQL injections): + 
-+ 
+This example shows how you use the `insert()` method to create a new record. (Protects the database from SQL injections):
+
 [source,groovy]
 ----
 $db->insert([
@@ -98,14 +98,14 @@ $db->insert([
     "values" => "Harri, 19, Oslo, Finland"
 ]);
 ----
-+ 
+
 Check the _API Documentation_ to learn more about the `insert()` method.
 
 Delete a record
 ---------------
 
-1. This example shows how you use the `delete()` method to delete an existing record: + 
-+ 
+This example shows how you use the `delete()` method to delete an existing record:
+
 [source,groovy]
 ----
 $this->DB->delete([
@@ -113,5 +113,5 @@ $this->DB->delete([
     "where" => "uid=3"
 ]);
 ----
-+ 
+
 Check the _API Documentation_ to learn more about the `delete()` method.
