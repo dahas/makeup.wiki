@@ -23,7 +23,7 @@ These settings affect the whole application. They can only be set in the `app.in
 Key, Values, Default, Type, Description
 **default_module**, "", "home", STRING, Rendered module when parameter `mod` is empty.
 **dev_mode**, "0, 1", 1, INT, Enables the debug panel.
-**url_rewriting**, "0, 1", 1, INT, Searchengine friendly URLs
+**url_rewriting**, "0, 1", 0, INT, Searchengine friendly URLs
 |======================================================
 
 === [mod_settings]
