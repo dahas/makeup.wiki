@@ -28,7 +28,7 @@ The _customVariables.scss file is actually a copy of the one that comes with boo
 
 == Adding the watcher
 
-So we do not have to generate the changes every time manually we add the watcher. The watcher tracks our changes and generates the valid css file automatically:
+So we do not have to generate the changes every time manually we add the watcher. The watcher tracks our changes and generates the valid css file automatically. On the root level run the following line:
 
 [source,groovy]
 ----
