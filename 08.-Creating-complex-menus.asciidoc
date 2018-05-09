@@ -13,7 +13,7 @@ text = "Your great module!"
 
 == Add an icon to a menu item
 
-The icons from *Iconico* are included in *makeUp*. Just supply the name of the icon. (See also: https://useiconic.com/open#icons):
+The icons from *Font-Awesome* are included in *makeUp 2.0*. Just supply the name of the icon. (See also: https://fontawesome.com/icons?d=gallery&m=free):
 
 [source,groovy]
 ----
@@ -22,7 +22,7 @@ The icons from *Iconico* are included in *makeUp*. Just supply the name of the i
 [menu]
 position = 70
 text = "Your great module!"
-icon = "thumb-up"
+icon = "thumbs-up"
 ----
 
 == Create a submenu
