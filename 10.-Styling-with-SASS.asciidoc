@@ -1,6 +1,6 @@
 == SASS
 
-*makeUp 2.0* comes with the SASS version of Bootstrap 4. So make sure you have SASS installed:
+*makeUp 2.0* comes with the SASS version of Bootstrap 4 and Font-Awesome. So make sure you have SASS installed:
 
 [source,groovy]
 ----
@@ -9,22 +9,24 @@ $ sass -v
 
 If SASS is available you will see something like: _Sass 3.5.5 (Bleeding Edge)_
 
-== Customize Bootstrap
+== Customize
 
 If you do not know SASS yet, you should look out for a quick tutorial before going any further.
 
-To start customizing have a look into the public folder. And to be more specific: into the bootstrap-sass folder. There you´ll find currently three files:
+To start customizing have a look into the public/sass folder. There you´ll find the following files:
 [source,groovy]
 ----
 public
-|-- bootstrap-sass
-|   |-- _custom.scss
+|-- sass
+|   |-- _customFonts.scss
+|   |-- _customMixins.scss
+|   |-- _customStyles.scss
 |   |-- _customVariables.scss
-|   |-- bootstrap-sass-gen.scss
+|   |-- styles.scss
 |-- [...]
 ----
 
-The _customVariables.scss file is actually a copy of the one that comes with bootstrap. We make our modifications of the variables in this file. In the _custom.scss file we add our own styles or overwrite existing classes. The file bootstrap-sass-gen.scss is more or less the container. It is the one that imports the two files we were just talking about. It will be transformed into CSS later. If we would create a third file, we would include it in this file, so it can be imported as well.
+While styles.scss is more or less the container that brings everything together, the files preceded by '_custom' are those in which you insert your customization.
 
 == Adding the watcher
 
@@ -32,7 +34,7 @@ So we do not have to generate the changes every time manually we add the watcher
 
 [source,groovy]
 ----
-$ sass --watch public/bootstrap-sass/bootstrap-sass-gen.scss:public/resources/css/bootstrap-sass-gen.css
+$ sass --watch public/sass/styles.scss:public/resources/css/styles.css
 ----
 
 That´s it!
