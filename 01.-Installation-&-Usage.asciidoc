@@ -18,14 +18,20 @@ $ git clone https://github.com/dahas/makeup2.git
 ----
 $ cd makeup
 $ composer install
-$ cd ../public
-$ composer install
 ----
 TIP: If you don´t have composer installed, you can use the phar file.
 + 
 [source,groovy]
 ----
 $ php composer.phar install
+----
+
+1. Run composer to install the dependent libraries for the frontend: + 
++ 
+[source,groovy]
+----
+$ cd ../public
+$ composer install
 ----
 
 1. Start the build-in web server of PHP in the console with the following command: + 
