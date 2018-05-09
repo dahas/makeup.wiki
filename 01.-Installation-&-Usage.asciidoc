@@ -18,6 +18,8 @@ $ git clone https://github.com/dahas/makeup2.git
 ----
 $ cd makeup
 $ composer install
+$ cd ../public
+$ composer install
 ----
 TIP: If you don´t have composer installed, you can use the phar file.
 + 
