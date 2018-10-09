@@ -18,7 +18,7 @@ Templates are HTML snippets that contain markers and slices. A template of a mod
           </tr>
     </thead>
     <tbody>
-          <!-- ##SLICE_ROWS## begin -->
+          <!-- {{SLICE_ROWS}} begin -->
           <tr>
               <th scope="row">##UID##</th>
               <td>##NAME##</td>
@@ -26,7 +26,7 @@ Templates are HTML snippets that contain markers and slices. A template of a mod
               <td>##CITY##</td>
               <td>##COUNTRY##</td>
           </tr>
-          <!-- ##SLICE_ROWS## end -->
+          <!-- {{SLICE_ROWS}} end -->
      </tbody>
 </table>
 ----
@@ -97,7 +97,7 @@ $s = [];
 $s["{{SLICE_ROWS}}"] = "";
 
 // Iterate through data:
-foreach ($Item = $this->YourService->next()) {
+while ($Item = $this->YourService->next()) {
      $sm = [
          "##UID##" => $Item->getProperty("uid"),
          "##NAME##" => $Item->getProperty("name"),
