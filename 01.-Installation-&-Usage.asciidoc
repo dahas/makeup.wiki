@@ -38,6 +38,7 @@ $ composer install
 + 
 [source,groovy]
 ----
+$ cd ../makeup
 $ php cli.phar --serve
 ----
 
