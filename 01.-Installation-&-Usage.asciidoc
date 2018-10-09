@@ -12,7 +12,7 @@ $ git clone https://github.com/dahas/makeup2.git
 
 == Get started
 
-1. Run composer to install the dependent libraries for the php framework: + 
+1. From inside the folder of your project run composer to install the dependent libraries for the php framework: + 
 + 
 [source,groovy]
 ----
