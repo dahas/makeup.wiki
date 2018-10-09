@@ -5,8 +5,6 @@ Templates are HTML snippets that contain markers and slices. A template of a mod
 
 [source,groovy]
 ----
-<!-- Content of main template "your_module.html" -->
-
 <table class="table">
     <thead>
          <tr>
