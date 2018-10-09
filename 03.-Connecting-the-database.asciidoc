@@ -22,20 +22,24 @@ charset = "utf8"
 Connect the controller with the database
 ----------------------------------------
 
-TIP: This section is for complete understanding only. The recommended way to use the database is described in https://github.com/dahas/makeup2/wiki/04.-Creating-and-using-services[Creating and using services].
+TIP: This section is for better understanding only. The recommended way to use the database is described in https://github.com/dahas/makeup2/wiki/04.-Creating-and-using-services[Creating and using services].
 
-1. Open the controller file of your module and include the database library: + 
+1. Open the controller file of a module that should access the database and incude the database library: + 
 + 
 [source,groovy]
 ----
 use makeup\lib\DB;
 ----
 
-1. Create the database singleton in the `build()` method: + 
+1. Create the database singleton in the `build()` method of the module: + 
 + 
 [source,groovy]
 ----
-$db = DB::getInstance();
+protected function build($modName = "") : string
+{
+    // ...
+    $db = DB::getInstance();
+}
 ----
 
 Read from a table
@@ -45,10 +49,15 @@ Read from a table
 + 
 [source,groovy]
 ----
-$recordset = $db->select([
-    "columns" => "name, age, city",
-    "from" => "sampledata"
-]);
+protected function build($modName = "") : string
+{
+    // ...
+    $recordset = $db->select([
+        "columns" => "name, age, city",
+        "from" => "sampledata"
+    ]);
+}
+
 ----
 + 
 Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `select()` method.
@@ -57,16 +66,26 @@ Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentat
 + 
 [source,groovy]
 ----
-$count = $recordset->getRecordCount();
+protected function build($modName = "") : string
+{
+    // ...
+    $count = $recordset->getRecordCount();
+}
+
 ----
 
 1. The `$recordset` object also comes with a `next()` method, which creates an object of each record. Use the `next()` method to iterate through the collection: + 
 + 
 [source,groovy]
 ----
-while ($record = $recordset->next()) {
-    echo $record->name . ", " . $record->age . "\n";
+protected function build($modName = "") : string
+{
+    // ...
+    while ($record = $recordset->next()) {
+        echo $record->name . ", " . $record->age . "\n";
+    }
 }
+
 ----
 
 Update a record
@@ -76,11 +95,16 @@ This example shows how you use the `update()` method to update a specific record
 
 [source,groovy]
 ----
-$db->update([
-    "table" => "sampledata",
-    "set" => "name='Claudia', city='Berlin'",
-    "where" => "uid=1"
-]);
+protected function build($modName = "") : string
+{
+    // ...
+    $db->update([
+        "table" => "sampledata",
+        "set" => "name='Claudia', city='Berlin'",
+        "where" => "uid=1"
+    ]);
+}
+
 ----
 
 Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `update()` method.
@@ -92,11 +116,16 @@ This example shows how you use the `insert()` method to create a new record. (Pr
 
 [source,groovy]
 ----
-$db->insert([
-    "into" => "sampledata",
-    "columns" => "name, age, city, country",
-    "values" => "Harri, 19, Oslo, Finland"
-]);
+protected function build($modName = "") : string
+{
+    // ...
+    $db->insert([
+        "into" => "sampledata",
+        "columns" => "name, age, city, country",
+        "values" => "Harri, 19, Oslo, Finland"
+    ]);
+}
+
 ----
 
 Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `insert()` method.
@@ -108,10 +137,15 @@ This example shows how you use the `delete()` method to delete an existing recor
 
 [source,groovy]
 ----
-$this->DB->delete([
-    "from" => "sampledata",
-    "where" => "uid=3"
-]);
+protected function build($modName = "") : string
+{
+    // ...
+    $this->DB->delete([
+        "from" => "sampledata",
+        "where" => "uid=3"
+    ]);
+}
+
 ----
 
 Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `delete()` method.
