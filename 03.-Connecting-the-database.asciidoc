@@ -31,7 +31,7 @@ TIP: This section is for better understanding only. The recommended way to use t
 use makeup\lib\DB;
 ----
 
-1. Create the database singleton in the `build()` method of the module: + 
+1. Create the database singleton in the `build()` method of the controller: + 
 + 
 [source,groovy]
 ----
