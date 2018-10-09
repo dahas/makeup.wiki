@@ -1,10 +1,10 @@
 == Download
 
-You can download *makeUp 2.0* as a ZIP file from https://github.com/dahas/makeup2/archive/master.zip[GitHub]. Unzip the file and copy/paste everything that´s inside the folder "makeup2-master" to the root directory of your project.
+You can download *makeUp 2.0* as a ZIP file from https://github.com/dahas/makeup2/archive/master.zip[GitHub]. Create a folder for your project in your servers root directory. Unzip the file and copy/paste everything that´s inside "makeup2-master" to the folder you just created.
 
 == Clone
 
-Alternatively you can clone its sources into the root directory:
+Alternatively you can clone its sources into the root directory of your webserver:
 [source,groovy]
 ----
 $ git clone https://github.com/dahas/makeup2.git
