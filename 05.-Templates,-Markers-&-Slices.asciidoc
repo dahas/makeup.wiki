@@ -65,7 +65,7 @@ return $this->getTemplate()->parse($m);
 Slices
 ------
 
-A slice is an HTML Snippet within a template. It is defined by two markers, one at the beginning and one at the end. Both markers are included in comments, so they do not interrupt the HTML. In order to distinguish slice markers from regular markers, I shaped the markers differently in this example:
+A slice is an HTML Snippet within a template. It is defined by two markers, one at the beginning and one at the end. Both slice-markers are included in comments, so they do not interrupt the HTML:
 
 [source,groovy]
 ----
@@ -91,6 +91,7 @@ Then you render the slice and inject it to the template:
 
 [source,groovy]
 ----
+$m = [];
 $s = [];
 $s["{{SLICE_ROWS}}"] = "";
 
@@ -103,7 +104,7 @@ while ($Item = $this->YourService->next()) {
          "##CITY##" => $Item->getProperty("city"),
          "##COUNTRY##" => $Item->getProperty("country")
     ];
-     .    
+     
     // Parse the slice and assign it to the slices array:
     $s["{{SLICE_ROWS}}"] .= $slice->parse($sm);
 }
