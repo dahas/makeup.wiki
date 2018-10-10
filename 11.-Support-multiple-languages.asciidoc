@@ -48,4 +48,13 @@ $m["##LANG_RESOURCE##"] = Lang::get("string_resource");
 ----
 $m["##LANG_RESOURCE##"] = Lang::get("module", "string_resource");
 ----
++
+1. Sometimes you have to set a string in the ini file of a module. For example when setting up a menu item. To get the translated string of the menu item from the specific JSON file assign the resource in the config file with an asterisk prefix like this: +
++ 
+[source,groovy]
+----
+[menu]
+...
+text = *menu_item ; Resource is taken from lang/xx.json
+----
 
