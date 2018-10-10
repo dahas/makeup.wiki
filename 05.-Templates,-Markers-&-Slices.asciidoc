@@ -43,7 +43,7 @@ You can shape markers as you like. Here are some suggestions:
  ***MARKER***
 ----
 
-I recommend the double-hashtags, but it´s up to you. The decisive factor is that the marker matches its definition in the controller.
+I recommend the double-hashtags, but it´s up to you. The decisive factor is that the marker matches its definition in the controller. In the template at the beginning of this page I use both curly braces and hashtags. In this way I distinguish between sections (slices) and simple placeholders (markers).
 
 You assign content to the markers in the controllers `build()` method:
 
