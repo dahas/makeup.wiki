@@ -34,4 +34,5 @@ Apart from the following names you can name your additional parameters whatever 
 RQ::GET("app");    // Reserved to force or avoid wrapping. (STRING, "wrap" or "nowrap", default: "wrap")
 RQ::GET("mod");    // Reserved for the name of the module to be rendered. (STRING)
 RQ::GET("task");   // Reserved for the task to be executed. (STRING)
+RQ::GET("lang");   // Reserved for a specific language code. (STRING)
 ----
