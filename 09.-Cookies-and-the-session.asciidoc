@@ -18,7 +18,7 @@ There is a simple way to read and write cookies either with JavaScript in the fr
 [source,groovy]
 ----
 <script>
-    cookie.get("parameter");
+    var c_value = cookie.get("parameter");
 </script>
 ----
 
@@ -61,7 +61,7 @@ Cookie::set("parameter", "value");
 
 [source,groovy]
 ----
-Cookie::get("parameter");
+$c_value = Cookie::get("parameter");
 ----
 
 ==== Clearing a value:
