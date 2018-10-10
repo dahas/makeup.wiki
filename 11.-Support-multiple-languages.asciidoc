@@ -28,29 +28,29 @@ Which JSON file to load depends on the request parameter *lang*, that you have t
 
 == Getting the language specific string resource
 
-1. First include the language library on top of the controller: +
-+
+First include the language library on top of the controller: 
+
 [source,groovy]
 ----
 use makeup\lib\Lang;
 ----
-+
-1. Use the following method to assign the string resource to a marker in the controller of the module: +
-+ 
+
+Use the following method to assign the string resource to a marker in the controller of the module: +
+
 [source,groovy]
 ----
 $m["##LANG_RESOURCE##"] = Lang::get("string_resource");
 ----
-+
-1. The above snippet inserts the string from the associated module. Beyond that it is also possible to insert a string resource from another module: +
-+ 
+
+The above snippet inserts the string from the associated module. Beyond that it is also possible to insert a string resource from another module:
+
 [source,groovy]
 ----
 $m["##LANG_RESOURCE##"] = Lang::get("module", "string_resource");
 ----
-+
-1. Sometimes you have to set a string in the ini file of a module. For example when setting up a menu item. To get the translated string of the menu item from the specific JSON file assign the resource in the config file with an asterisk prefix like this: +
-+ 
+
+Sometimes you have to set a string in the ini file of a module. For example when setting up a menu item. To get the translated string of the menu item from the specific JSON file assign the resource in the config file with an asterisk prefix like this: +
+
 [source,groovy]
 ----
 [menu]
