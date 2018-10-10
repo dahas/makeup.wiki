@@ -4,7 +4,7 @@ There is folder named *lang* within the makeup directory. Here you place a JSON 
 
 == String resources
 
-The structure of a JSON file is a collection of objects (representing modules) and properties. Each property is an identifier of a string resource. Let´s have a look inside such a file:
+The structure of a JSON file is a collection of objects (representing modules) and properties. Each property is an identifier of a string resource. Let´s have a look inside such a file (en.json):
 
 [source,groovy]
 ----
