@@ -24,7 +24,7 @@ The structure of a JSON file is a collection of objects (representing modules) a
 
 == Detecting the language
 
-Which JSON file to load depends on the request parameter *lang*, that you have to add to the URI. For example: http://www.your_domain.tld/?lang=fr. 
+Which JSON file to load depends on the request parameter *lang*, that you have to add to the URI. For example: http://www.your_domain.tld/?lang=fr. If no language parameter is provided with the URI the default value will be used as it is specified in the app.ini.
 
 == Getting the language specific string resource
 
