@@ -56,7 +56,7 @@ Key,Values,Default,Type,Description
 Key,Values,Default,Type,Description
 **position**, "",100,INT,"Order of the menu item (unique, required)."
 **text**, "","",STRING,Displayed text in the menu
-**icon**, "","",STRING,Icon name. (Check out: https://useiconic.com/open#icons)
+**icon**, "","",STRING,Icon name. (Check out: https://fontawesome.com/icons?d=gallery&m=free)
 **route**,"","",STRING, Custom route. Either path or parameters.
 **submenu_of**,"","",STRING,The menu item under which this module should be inserted.
 **separate**, "0, 1",0,INT,Adds a horizontal line above the item.
