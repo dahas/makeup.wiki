@@ -18,7 +18,7 @@ E.g. `?mod=your_module&param=Hello`: +
 RQ::GET("param");  // "Hello"
 ----
 
-1. The `POST()` method returns the value of a formular field: + 
+1. The `POST()` method returns the value of a field of a submitted formular: + 
 + 
 [source,groovy]
 ----
