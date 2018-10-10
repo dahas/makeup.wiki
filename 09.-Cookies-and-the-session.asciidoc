@@ -1,6 +1,6 @@
 == Cookies
 
-There is a simple way to read and write cookies either with JavaScript in the frontend or with PHP in the backend. The name of the cookie is "makeup". You can change its name in the app.ini file. There you can also modify the days until the cookie expires. "cookie" is an object, that is created automatically and is available when running the app.
+There is a simple way to read and write cookies either with JavaScript in the frontend or with PHP in the backend. The name of the cookie is "__makeup__". You can change its name in the app.ini file. There you can also modify the days until the cookie expires. "cookie" is an object, that is created automatically and is available when running the app.
 
 === 1. Access the cookie on the client-side with JavaScript
 
@@ -76,6 +76,39 @@ Cookie::clear("parameter");
 [source,groovy]
 ----
 Cookie::destroy();
+----
+
+
+== The session
+
+Getting access to the session is done much the same way as with cookies on the server-side.
+
+==== Include the session library:
+
+[source,groovy]
+----
+use makeup\lib\Session;
+----
+
+==== Adding/modifying a value:
+
+[source,groovy]
+----
+Session::set("parameter", "value");
+----
+
+==== Reading a value:
+
+[source,groovy]
+----
+$s_value = Session::get("parameter");
+----
+
+==== Clearing a value:
+
+[source,groovy]
+----
+Session::clear("parameter");
 ----
 
 
