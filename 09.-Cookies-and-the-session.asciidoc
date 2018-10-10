@@ -1,0 +1,24 @@
+== Cookies
+
+There is a simple way to read and write cookies either with Javascript in the frontend or with PHP in the backend.
+
+=== 1. In the frontend with Javascript
+
+==== Setting a cookie:
+
+[source,groovy]
+----
+use makeup\lib\RQ;
+----
+
+
+
+
+1. The `GET()` method returns the value of a specific request parameter. + 
++ 
+E.g. `?mod=your_module&param=Hello`: + 
++ 
+[source,groovy]
+----
+RQ::GET("param");  // "Hello"
+----
