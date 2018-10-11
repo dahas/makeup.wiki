@@ -55,3 +55,12 @@ If you want readable search-engine-friendly URLS you have to use the Apache webs
     ServerName your_project.tld
 </VirtualHost>
 ----
+
+To enable the rewriting set the following flag in the app.ini:
+
+[source,groovy]
+----
+[app_settings]
+...
+url_rewriting = 1
+----
