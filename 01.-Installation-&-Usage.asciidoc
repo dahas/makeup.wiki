@@ -46,7 +46,7 @@ $ php cli.phar --serve
 
 == Configuring the Apache webserver for rewriting
 
-If you want readable search-engine-friendly URLS you have to use the Apache webserver. Therefore the folder of your project must reside inside htdocs and the public directory within your project must be set as the root directory where the Apache should serve from. Below is an example of a virtual host as configured in httpd-vhost.conf:
+If you want readable search-engine-friendly URLS you have to use the Apache webserver. Therefore the folder of your project must reside inside htdocs and the public directory within your project must be set as the root directory from where the Apache should serve from. Below is an example of a virtual host as configured in httpd-vhost.conf:
 
 [source,groovy]
 ----
