@@ -1,8 +1,8 @@
 == About makeUp 2.0
 
-*makeUp 2.0* is an experimental "just for fun" PHP framework. It is easy to use, flexible, lighweight and endless scalable. It was originally conceived in 2009 as an MVC pattern, for the complex application of a German telecommunications company, by Martin Wolf. In 2016 it was completely refactored and adjusted to support capabilities of PHP 5.6 and since 2017 it supports features of PHP 7.2. *makeUp 2.0* has never been tested in large-scale use. You can download and use it at your own risk. If you stumble upon errors and/or problems, let me know.
+*makeUp 2.0* is a PHP framework. It is easy to use, flexible, lightweight and endless scalable. It was originally conceived in 2009 as an MVC pattern, for the complex application of a German telecommunications company, by Martin Wolf. In 2016 it was completely refactored and adjusted to support capabilities of PHP 5.6 and since 2017 it supports features of PHP 7. *makeUp 2.0* is free to use. You can download and use it at your own risk. If you stumble upon errors and/or problems, let me know.
 
-*makeUp 2.0* as it comes is specifically designed to develop applications based on *Bootstrap 4* easily from the ground up. Maybe in a future update more UI frameworks will be supported. For now, with a little tweaking, you can include any other frameworks on your own, if you like.
+*makeUp 2.0* as it comes is specifically designed to develop applications based on the *Bootstrap UI framework* easily from the ground up. Maybe in a future update more frameworks will be supported. For now, with a little tweaking, you can include any other frameworks on your own, if you like.
 
 Last but not least: The processing of the templates was inspired by the early TYPO3 framework of Kasper Skårhøj. Although it would be easy to include a modern template engine, I have taken over the basic functionality of the old TYPO3, because I always liked it. But don´t get me wrong: It´s not a 1 to 1 copy! ;-)
 
