@@ -44,9 +44,11 @@ $ php cli.phar --serve
 
 1. Open your web browser, enter http://localhost:8080 and see, whether your app is running correctly or not.
 
-== Configuring the Apache webserver for rewriting
+== Configuring the Apache webserver
 
-If you want readable search-engine-friendly URLS you have to use the Apache webserver. Therefore the folder of your project must reside inside htdocs and the public directory within your project must be set as the root directory from where the Apache should serve from. Below is an example of a virtual host as configured in httpd-vhost.conf:
+=== Document root
+
+The folder of your project must reside inside htdocs and the public directory within your project must be set as the root directory from where the Apache should serve from. Below is an example of a virtual host as configured in httpd-vhost.conf:
 
 [source,groovy]
 ----
@@ -56,7 +58,9 @@ If you want readable search-engine-friendly URLS you have to use the Apache webs
 </VirtualHost>
 ----
 
-To enable the rewriting set the following flag in the app.ini:
+=== Rewriting
+
+To enable search engine friendly URLs the rewrite module (mod_rewrite) of the Apache must be enabled and in *makeUp* the flag for rewriting in the app.ini must be set to 1:
 
 [source,groovy]
 ----
