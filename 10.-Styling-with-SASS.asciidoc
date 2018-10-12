@@ -7,13 +7,13 @@
 $ sass --version
 ----
 
-If SASS is available you will see something like: _Sass 3.5.5 (Bleeding Edge)_
+If SASS is available the version will be displayed in the console.
 
-== Customize
+== Customise
 
 If you do not know SASS yet, you should look out for a quick tutorial before going any further.
 
-To start customizing have a look into the public/sass folder. There you´ll find the following files:
+To start customising have a look into the public/sass folder. There you´ll find the following files:
 [source,groovy]
 ----
 public
