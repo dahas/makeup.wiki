@@ -4,7 +4,7 @@
 
 [source,groovy]
 ----
-$ sass -v
+$ sass --version
 ----
 
 If SASS is available you will see something like: _Sass 3.5.5 (Bleeding Edge)_
