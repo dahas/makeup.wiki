@@ -7,9 +7,9 @@
 $ npm install -g sass
 ----
 
-== Customise
+*npm* is the packet manager of NodeJS. If you are interested in other install options please visit the https://sass-lang.com[official website].
 
-If you are new to SASS you better visit the https://sass-lang.com[official website] first.
+== Customise
 
 To start customising have a look into the public/sass folder. There you´ll find the following files:
 [source,groovy]
