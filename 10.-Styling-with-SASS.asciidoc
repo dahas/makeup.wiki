@@ -1,17 +1,15 @@
 == SASS
 
-*makeUp 2.0* comes with the SASS version of Bootstrap 4 and Font-Awesome. So make sure you have SASS installed:
+*makeUp 2.0* comes with the SASS version of Bootstrap 4 and Font-Awesome. So if you have not installed a SASS distribution yet, you should do it now:
 
 [source,groovy]
 ----
-$ sass --version
+$ npm install -g sass
 ----
-
-If SASS is available the version will be displayed in the console.
 
 == Customise
 
-If you do not know SASS yet, you should look out for a quick tutorial before going any further.
+If you are new to SASS you better visit the https://sass-lang.com[official website] first.
 
 To start customising have a look into the public/sass folder. There you´ll find the following files:
 [source,groovy]
