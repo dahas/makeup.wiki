@@ -8,7 +8,7 @@ Create a module with the CLI
 $ php makeup/cli.phar --create-module YourModule
 ----
 
-1. Check the info in the terminal. If all files and folders have been created successfully your module has the following structure: + 
+1. Check the info in the terminal. If all files and folders have been created successfully and your module has the following structure: + 
 + 
 [source,groovy]
 ----
