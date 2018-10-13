@@ -26,7 +26,7 @@ The structure of a JSON file is a collection of objects (representing modules) a
 
 == Detecting the language
 
-Has no specif language been choosen with the language selector, the language of the users webbrowser is detected and is used by default. If the language of the users browser is not available as translation, the default language will be the one that is defined in the app.ini.
+Has no specific language been chosen with the language selector, the language of the users web-browser is detected and is used by default. If the language of the users browser is not available as translation, the default language will be the one that is defined in the app.ini.
 
 == Getting the language specific string resource
 
