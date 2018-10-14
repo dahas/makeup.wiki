@@ -14,11 +14,13 @@ The structure of a JSON file is a collection of objects (representing modules) a
     "app": {
         "title":  "makeUp",
         "subtitle":  "Makes Bootstrap a doddle!",
-        "paragraph_1":  "This is the first paragraph ..."
+        "paragraph_1":  "This is the first paragraph ...",
+        ...
     },
     "your_module": {
         "title":  "Your Module",
-        "extra":  "This is another string resource."
+        "extra":  "This is another string resource.",
+        ...
     },
     ...
 }
