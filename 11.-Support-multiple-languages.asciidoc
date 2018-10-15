@@ -2,7 +2,7 @@
 
 There is folder named *lang* within the makeup directory. Here you place a JSON file for every language you want to support. As name of the file you have to use the language code according to the standard ISO 639-1 (e. g. fr.json for french). 
 
-Important: When adding, extending or modifying a language the session must be renewed. Otherwise your changes won´t have effect.
+Important: When adding, extending or modifying a language and the developer mode in app.ini is turned off the session must be renewed.
 
 == String resources
 
