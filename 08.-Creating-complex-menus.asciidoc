@@ -1,5 +1,7 @@
 == Extend the main menu
 
+Important: When extending or modifying the menu and the developer mode in app.ini is turned off the session must be renewed.
+
 To let a module appear as an item in the main menu, all you have to do is to set a unique number for its position and a text in its config file:
 
 [source,groovy]
