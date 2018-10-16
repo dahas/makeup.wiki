@@ -91,7 +91,7 @@ public function yourTask()
 Tasks can be executed in two different ways: 
 
 1. *In the front-end* + 
-A task will be executed in the browser by adding `?app=nowrap&mod=your_module&task=yourTask` (or in case of rewriting `/nowrap/your_module/yourTask`) to the URL. If what your task returns will be wrapped in the apps template depends on the first parameter of the URI: you can choose between "wrap" or "nowrap". You must specify one of the two!
+A task will be executed in the browser by adding `?app=nowrap&mod=your_module&task=yourTask` (or in case of rewriting `/nowrap/your_module/yourTask/`) to the URL. If what your task returns will be wrapped in the apps template depends on the first parameter of the URI: you can choose between "wrap" or "nowrap". You must specify one of the two!
 
 2. *In the back-end* + 
 Just instantiate your module in another module and call the method of the task: + 
