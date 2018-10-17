@@ -1,5 +1,34 @@
-Create a module with the CLI
-----------------------------
+== Module types
+
+Currently a module can be of type PAGE, MENU or CONTENT. Below is a description of each type:
+
+* *Type PAGE*: The module acts like a page and can be opened from the menu bar.
+* *Type MENU*: The module is an anchor item for a sub menu.
+* *Type CONTENT*: The module is part of a page and is not accessible from the menu.
+
+== Pre-built modules
+
+There are a few modules integrated in *makeUp*. Here is a short description of what each module does:
+
+=== Index(Type: PAGE)
+
+Is the default homepage.
+
+=== Navigation (Type: CONTENT)
+
+Creates the bootstrap navigation bar. 
+
+=== Login (Type: CONTENT)
+
+Integration of a sign in form in two variants. 
+
+=== Language selector (Type: CONTENT)
+
+Drop down button to change the language.
+
+sdasasdsa
+
+== Create your own module
 
 1. From within the directory of your project use the CLI to create a module. Give your module a unique name and make sure a module with the same name doesn´t already exist: + 
 + 
