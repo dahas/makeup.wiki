@@ -26,8 +26,6 @@ Integration of a sign in form in two variants.
 
 Drop down button to change the language.
 
-sdasasdsa
-
 == Create your own module
 
 1. From within the directory of your project use the CLI to create a module. Give your module a unique name and make sure a module with the same name doesn´t already exist: + 
