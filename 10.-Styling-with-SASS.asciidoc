@@ -28,11 +28,11 @@ While styles.scss is more or less the container that brings everything together,
 
 == Adding the watcher
 
-So we do not have to generate the changes every time manually we add the watcher. The watcher tracks our changes and generates the valid css file automatically. On the root level run the following line:
+So we do not have to generate the changes every time manually we add the watcher. The watcher tracks our changes and generates the valid css file automatically. On the root level run the following command in the cli:
 
 [source,groovy]
 ----
-$ sass --watch public/sass/styles.scss:public/resources/css/styles.css
+$ php makeup/cli.phar --sass-watch
 ----
 
 That´s it!
