@@ -20,7 +20,7 @@ Creates the bootstrap navigation bar.
 
 === Login (Type: CONTENT)
 
-Integration of a sign in form in two variants: small form for navigation bar and a standard form for a login page. 
+Integration of a sign in form in two variants: small form for the navigation bar and a standard form for a login page. 
 
 === Language selector (Type: CONTENT)
 
