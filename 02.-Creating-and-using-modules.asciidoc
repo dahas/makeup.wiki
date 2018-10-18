@@ -3,7 +3,7 @@
 Currently a module can be of type PAGE, MENU or CONTENT. Below is a description of each type:
 
 * *Type PAGE*: The module acts like a page and can be opened from the menu bar.
-* *Type MENU*: The module is an anchor item for a sub menu.
+* *Type MENU*: The only function this module has is to appear as a menu item which is an anchor for a sub menu.
 * *Type CONTENT*: The module is part of a page and is not accessible from the menu.
 
 == Pre-built modules
