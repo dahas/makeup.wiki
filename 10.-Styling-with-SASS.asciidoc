@@ -34,5 +34,3 @@ So we do not have to generate the changes every time manually we add the watcher
 ----
 $ php makeup/cli.phar --sass-watch
 ----
-
-That´s it!
