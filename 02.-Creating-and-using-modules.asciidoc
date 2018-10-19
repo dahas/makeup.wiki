@@ -8,7 +8,7 @@ Currently a module can be of type PAGE, MENU or CONTENT. Below is a description 
 
 == Pre-built modules
 
-There are a few modules integrated in *makeUp*. Here is a short description of what each module does:
+There are a few modules integrated in *makeUp*, which you can use and modify to fit your needs. Here is a short description of what each module does:
 
 === Index(Type: PAGE)
 
