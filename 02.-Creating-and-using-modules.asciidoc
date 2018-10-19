@@ -89,15 +89,15 @@ If you look in the app folder and its controller file, you will notice that the 
 It is possible to use a module in two different ways: 
 
 1. *Standalone* + 
-A standalone module runs in the browser by adding `?app=nowrap&mod=your_module` (or in case of rewriting `/nowrap/your_module/`) to the URL. The `app=nowrap` parameter avoids the module being rendered as a subset of the app. 
+A standalone module is of type PAGE and runs in the browser by adding `?app=nowrap&mod=your_module` (or in case of rewriting `/nowrap/your_module/`) to the URL. The `app=nowrap` parameter avoids the module being rendered as a subset of the app. 
 
 2. *As an extension* + 
-You can extend modules with as many other modules as you like. Just instantiate an extending module inside the `build()` method of the current module and render it: + 
+You can extend modules of type PAGE with as many other modules of type CONTENT as you like. Just create extending modules inside the `build()` method of the current module: + 
 + 
 [source,groovy]
 ----
 $YourModule = Module::create("your_module");
-$html = $YourModule->render();
+$html = $YourModule->build();
 ----
 + 
 Usually you would assign the rendered result to a marker in the template. Read about this in the section https://github.com/dahas/makeup2/wiki/05.-Templates,-Markers-&-Slices[Templates, Markers & Slices].
