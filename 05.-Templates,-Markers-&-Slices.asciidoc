@@ -130,7 +130,7 @@ An alternative way to work with slices is to outsource the HTML snippets to thei
           </tr>
     </thead>
     <tbody>
-          {{SLICE_ROWS}}
+          ##SLICE_ROWS##
     </tbody>
 </table>
 ----
@@ -168,7 +168,7 @@ foreach ($Item = $this->YourService->next()) {
     ];
      .    
     // Parse the slice and assign it to the markers array:
-    $m["{{SLICE_ROWS}}"] .= $slice->parse($sm);
+    $m["##SLICE_ROWS##"] .= $slice->parse($sm);
 }
  .    
 return $this->getTemplate()->parse($m);
