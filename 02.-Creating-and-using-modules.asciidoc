@@ -109,7 +109,7 @@ Public methods of a module are the so called *tasks*. Tasks are perfect for all 
 
 [source,groovy]
 ----
-public function build()
+protected function build()
 {...}
 
 /**
