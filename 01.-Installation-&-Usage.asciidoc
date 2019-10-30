@@ -48,7 +48,7 @@ The folder of your project must reside inside htdocs and the public directory wi
 
 === Rewriting
 
-To enable search engine friendly URLs, the rewrite module (mod_rewrite) of the Apache must be enabled. Then you can set the flag for rewriting in makup/app/config/app.ini to 1:
+To enable search engine friendly URLs, the rewrite module (mod_rewrite) of the Apache must be enabled. Then you can set the flag for rewriting in *makup/app/config/app.ini* to 1:
 
 [source,groovy]
 ----
