@@ -4,7 +4,7 @@ You can download *makeUp 2.0* as a ZIP file from https://github.com/dahas/makeup
 
 == Clone
 
-Alternatively you can clone its sources from GitHub:
+Alternatively you can clone its sources directly into your project folder by running the following command in the console:
 [source,groovy]
 ----
 $ git clone https://github.com/dahas/makeup2.git
@@ -12,26 +12,12 @@ $ git clone https://github.com/dahas/makeup2.git
 
 == Get started
 
-1. From inside the folder of your project run composer to install the dependent libraries for the php framework: + 
-+ 
-[source,groovy]
-----
-$ cd makeup
-$ composer install
-----
-TIP: If you don´t have composer installed, you can use the phar file.
-+ 
-[source,groovy]
-----
-$ php composer.phar install
-----
-
-1. Run composer to install the dependent libraries for the frontend: + 
+1. Run npm to install the dependent libraries for the frontend. (If you cannot run npm in the console, you probably haven't installed https://nodejs.org[NodeJS] yet): + 
 + 
 [source,groovy]
 ----
 $ cd ../public
-$ composer install
+$ npm install
 ----
 
 1. Start the build-in webserver of PHP in the console with the following command: + 
@@ -45,6 +31,8 @@ $ php cli.phar --serve
 1. Open your web browser, enter http://localhost:8080 and see, whether your app is running correctly or not.
 
 == Configuring the Apache webserver
+
+In order to benefit from URL rewriting, you have to run your app on an Apache web server. Next comes a description of how the Apache has to be set up.
 
 === Document root
 
@@ -60,7 +48,7 @@ The folder of your project must reside inside htdocs and the public directory wi
 
 === Rewriting
 
-To enable search engine friendly URLs the rewrite module (mod_rewrite) of the Apache must be enabled and in *makeUp* the flag for rewriting in the app.ini must be set to 1:
+To enable search engine friendly URLs, the rewrite module (mod_rewrite) of the Apache must be enabled. Then you can set the flag for rewriting in makup/app/config/app.ini to 1:
 
 [source,groovy]
 ----
