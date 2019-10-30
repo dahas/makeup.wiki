@@ -16,7 +16,7 @@ $ git clone https://github.com/dahas/makeup2.git
 + 
 [source,groovy]
 ----
-$ cd ../public
+$ cd public
 $ npm install
 ----
 
@@ -24,8 +24,8 @@ $ npm install
 + 
 [source,groovy]
 ----
-$ cd ../makeup
-$ php cli.phar --serve
+$ cd ..
+$ php makeup/cli.phar --serve
 ----
 
 1. Open your web browser, enter http://localhost:8080 and see, whether your app is running correctly or not.
