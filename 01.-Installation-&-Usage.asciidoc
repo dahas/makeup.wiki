@@ -1,5 +1,4 @@
 == Download and install the CLI
-
 *makeUp 2.0* comes with a CLI to install the framework and to perform several actions with it. So the first thing, that you have to do, is install the CLI globally, by executing the following command in the console: + 
 [source,groovy]
 ----
@@ -8,7 +7,6 @@ npm i -g makeup-cli
 If you run into an error, it probably has to do with a missing https://nodejs.org[NodeJS] installation. Please download Nodejs from here https://nodejs.org and repeat this step.
 
 == Download and install SASS:
-
 For CSS pre-processing *makeUp 2.0* uses SASS. Even if you have SASS installed already, you have to install node-sass for the framework to work properly: + 
 [source,groovy]
 ----
@@ -16,7 +14,6 @@ npm i -g node-sass
 ----
 
 == Create your project
-
 Create a new empty folder for your project and open it in your favorite IDE:
 [source,groovy]
 ----
@@ -24,16 +21,15 @@ $ mkdir path/to/your/new_folder
 ----
 
 == Install the framework and dependencies
-
 Now that you are in an empty folder and have the CLI available, it´s time to fill your project with something you can work with:
 [source,groovy]
 ----
 $ makeup --install
 ----
+After the installation finished successfully, you should see several files and two folders: 'makeup' and 'public'. The 'makeup' folder contains the resources of the framework and 'public' contains those files, that are served to the client.
 
-== Test it
-
-After the installation finished successfully, you should test your app with the build in web server:
+== Test it 
+Let´s test your app with the build in web server:
 [source,groovy]
 ----
 $ makeup --serve
