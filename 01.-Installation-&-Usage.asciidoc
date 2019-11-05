@@ -26,7 +26,7 @@ Now that you are in an empty folder and have the CLI available, it´s time to fi
 ----
 $ makeup --install
 ----
-After the installation finished successfully, you should see several files and two folders: 'makeup' and 'public'. The 'makeup' folder contains the resources of the framework and 'public' contains those files, that are served to the client.
+After the installation finished successfully, you should see some files and two folders: 'makeup' and 'public'. The 'makeup' folder contains the resources of the framework and 'public' contains those files, that are served to the client.
 
 == Test it 
 Let´s test your app with the build in web server:
