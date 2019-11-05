@@ -4,7 +4,7 @@
 ----
 npm i -g makeup-cli
 ----
-If you run into an error, it probably has to do with a missing https://nodejs.org[NodeJS] installation. Please download Nodejs from here https://nodejs.org and repeat this step.
+If you run into an error, it probably has to do with a missing https://nodejs.org[NodeJS] installation. Please download NodeJS from here https://nodejs.org and repeat this step.
 
 == Download and install SASS:
 For CSS pre-processing *makeUp 2.0* uses SASS. Even if you have SASS installed already, you have to install node-sass for the framework to work properly: + 
