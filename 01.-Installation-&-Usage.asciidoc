@@ -1,34 +1,44 @@
-== Download
+== Download and install the CLI
 
-You can download *makeUp 2.0* as a ZIP file from https://github.com/dahas/makeup2/archive/master.zip[GitHub]. Create a folder for your project. Unzip the file and copy/paste everything that´s inside "makeup2-master" to the folder you just created.
-
-== Clone
-
-Alternatively you can clone its sources directly into your project folder by running the following command in the console:
+*makeUp 2.0* comes with a CLI to install the framework and to perform several actions with it. So the first thing, that you have to do, is install the CLI globally, by executing the following command in the console: + 
 [source,groovy]
 ----
-$ git clone https://github.com/dahas/makeup2.git
+npm i -g makeup-cli
 ----
+If you run into an error, it probably has to do with a missing https://nodejs.org[NodeJS] installation. Please download Nodejs from here https://nodejs.org and repeat this step.
 
-== Get started
+== Download and install SASS:
 
-1. Run npm to install the dependent libraries for the frontend. (If you cannot run npm in the console, you probably haven't installed https://nodejs.org[NodeJS] yet): + 
-+ 
+For CSS pre-processing *makeUp 2.0* uses SASS. Even if you have SASS installed already, you have to install node-sass for the framework to work properly: + 
 [source,groovy]
 ----
-$ cd public
-$ npm install
+npm i -g node-sass
 ----
 
-1. Start the build-in webserver of PHP in the console with the following command: + 
-+ 
+== Create your project
+
+Create a new empty folder for your project and open it in your favorite IDE:
 [source,groovy]
 ----
-$ cd ..
-$ php makeup/cli.phar --serve
+$ mkdir path/to/your/new_folder
 ----
 
-1. Open your web browser, enter http://localhost:8080 and see, whether your app is running correctly or not.
+== Install the framework and dependencies
+
+Now that you are in an empty folder and have the CLI available, it´s time to fill your project with something you can work with:
+[source,groovy]
+----
+$ makeup --install
+----
+
+== Test it
+
+After the installation finished successfully, you should test your app with the build in web server:
+[source,groovy]
+----
+$ makeup --serve
+----
+Open your web browser, enter http://localhost:2400 and check, whether your app is running correctly or not.
 
 == Configuring the Apache webserver
 
@@ -41,7 +51,7 @@ The folder of your project must reside inside htdocs and the public directory wi
 [source,groovy]
 ----
 <VirtualHost *:80>
-    DocumentRoot "D:/htdocs/your_project/public"
+    DocumentRoot "path/to/your/new_folder/public"
     ServerName your_project.tld
 </VirtualHost>
 ----
