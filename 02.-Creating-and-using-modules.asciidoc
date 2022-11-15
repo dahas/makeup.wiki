@@ -32,7 +32,7 @@ Drop down button to change the language in the navigation bar.
 + 
 [source,groovy]
 ----
-$ php makeup/cli.phar --create-module YourModule
+$ makeup --create-module
 ----
 + 
 If your module should for example be of type _content_ and should also be protected add the specific flags like shown below: + 
