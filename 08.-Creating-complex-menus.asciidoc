@@ -99,7 +99,7 @@ or you create a special module of type _MENU_ like this:
 
 [source,groovy]
 ----
-$ php makeup/cli.phar --create-module YourModuleB MENU
+$ makeup --create-module // Follow the instructions
 ----
 
 An anchor menu item only makes sense when it has a submenu. For this reason it won´t show up as long as the associated drop-down is empty.
