@@ -7,10 +7,10 @@ Create a service with the CLI
 + 
 [source,groovy]
 ----
-$ php makeup/cli.phar --create-service YourService
+$ php makeup --create-service
 ----
 
-1. Check the info in the terminal.
+1. Follow the instructions in the terminal.
 
 Using a service
 ---------------
