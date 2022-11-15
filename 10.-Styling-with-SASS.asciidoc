@@ -32,5 +32,5 @@ So we do not have to generate the changes every time manually we add the watcher
 
 [source,groovy]
 ----
-$ php makeup/cli.phar --sass-watch
+$ makeup --sass-watch
 ----
