@@ -4,7 +4,7 @@
 
 [source,groovy]
 ----
-$ npm install -g sass
+$ npm install -g node-sass
 ----
 
 *npm* is the packet manager of NodeJS. If you are interested in other install options please visit the https://sass-lang.com[official website].
