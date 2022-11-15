@@ -7,7 +7,7 @@ Create a service with the CLI
 + 
 [source,groovy]
 ----
-$ php makeup --create-service
+$ makeup --create-service
 ----
 
 1. Follow the instructions in the terminal.
