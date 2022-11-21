@@ -2,11 +2,14 @@
 
 *makeUp 2.0* is a PHP framework, intended to build webpages based on Bootstrap fast and simple. It is free to use. You can download and use *makeUp 2.0* at your own risk. The development is still in progress, so you might stumble upon errors and/or problems. If so, just let me know.
 
-Read the https://github.com/dahas/makeup2/wiki/01.-Installation-&-Usage[Installation & Usage] guide to get started.
-
-Have fun!
-
 == Minimum requirements
 
+* Git
 * NodeJS
-* PHP 7.2 or higher
+* PHP 7.2
+
+== Getting started
+
+Continue with the https://github.com/dahas/makeup2/wiki/01.-Installation-&-Usage[Installation & Usage] guide.
+
+Have fun!
