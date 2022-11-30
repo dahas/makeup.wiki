@@ -1,11 +1,3 @@
-== Module types
-
-Currently a module can be of type PAGE, MENU or CONTENT. Below is a description of each type:
-
-* *Type PAGE*: Such modules act like pages and can be launched from the menu bar.
-* *Type MENU*: The only functionality of these modules are to appear as menu items which are anchors for sub menus.
-* *Type CONTENT*: Content modules are part of page modules and are not accessible from the menu.
-
 == Pre-built modules
 
 There are a few modules integrated in *makeUp*, which you can use and modify to fit your needs. Here is a short description of what each module does:
