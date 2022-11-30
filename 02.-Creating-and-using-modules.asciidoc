@@ -10,17 +10,21 @@ Currently a module can be of type PAGE, MENU or CONTENT. Below is a description 
 
 There are a few modules integrated in *makeUp*, which you can use and modify to fit your needs. Here is a short description of what each module does:
 
-=== Index(Type: PAGE)
+=== Index
 
 The section of the app that contains the default homepage.
 
-=== Navigation (Type: CONTENT)
+=== Navigation
 
 Creates the bootstrap navigation bar. 
 
-=== Login (Type: CONTENT)
+=== Authentication
 
 Integration of a sign in form in two variants: small form for the navigation bar and a standard form for a login page. 
+
+=== Registration
+
+A registration form. 
 
 === Language selector (Type: CONTENT)
 
