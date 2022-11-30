@@ -1,12 +1,14 @@
-== About makeUp 2.0
+== About makeUp
 
-*makeUp 2.0* is a PHP framework, intended to build webpages based on Bootstrap fast and simple. It is free to use. You can download and use *makeUp 2.0* at your own risk. The development is still in progress, so you might stumble upon errors and/or problems. If so, just let me know.
+*makeUp* is a PHP framework, intended to build single page applications based on Bootstrap fast and simple. It is free to use. You can download and use *makeUp* at your own risk. The development is still in progress. If you stumble upon errors, just let me know.
 
 == Minimum requirements
 
 * Git
 * NodeJS
-* PHP 7.2
+* PHP 8.1
+* XDebug
+* PHPUnit
 
 == Getting started
 
