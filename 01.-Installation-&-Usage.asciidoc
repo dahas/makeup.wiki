@@ -36,7 +36,7 @@ $ makeup --serve
 ----
 Open your web browser, enter http://localhost:2400 and check, whether your app is running correctly or not.
 
-_Hint: If you encounter an error regarding PHP at this point, please make sure PHP (7.2 or above) is properly installed and its PATH variable is set correctly. ($ php -v)_
+_Hint: If you encounter an error regarding PHP at this point, please make sure PHP (8.1 or above) is properly installed and its PATH variable is set correctly. ($ php -v)_
 
 == Configuring the Apache webserver
 
