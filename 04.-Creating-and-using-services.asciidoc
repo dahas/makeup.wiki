@@ -15,28 +15,28 @@ $ makeup --create-service
 Using a service
 ---------------
 
-With a _service_ you can access and manipulate data in a MySQL database in an easy manner. Before you can use the _service_, you have to create a table in the database and provide the _service_ some infos about this table.
+With a _service_ you can access and manipulate data in a MySQL database in an easy manner. Before you can use the _service_, you have to create a table in the database and provide some infos about this table.
 
 1. Open `makeup/services/yourservice.php` and change it accordingly: + 
 + 
 [source,groovy]
 ----
-parent::__construct([
-    "table" => "sampledata",
-    "uniqueID" => "uid",
-    "columns" => "name, age, city, country"
-]);
+#[Data(
+    table: 'table_name',
+    key: 'unique_id',
+    columns: 'col1, col2, col3, ...'
+)]
 ----
 
 1. in the controller of the module, where you want the service to be available, inject it like this: + 
 + 
 [source,groovy]
 ----
-/**
- * @Inject("makeup\services\YourService")
- */
+#[Inject('YourService')]
 private $YourService;
 ----
+
+Now your service is available. Find out next how you can display and manipulate data with it.
 
 CRUD functions
 --------------
