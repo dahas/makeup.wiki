@@ -44,7 +44,7 @@ In order to benefit from URL rewriting, you have to run your app on an Apache we
 
 === Document root
 
-The folder of your project must reside inside htdocs and the public directory within your project must be set as the root directory from where the Apache should serve from. Below is an example of a virtual host as configured in httpd-vhost.conf:
+The folder of your project must either reside in **htdocs** or in a folder that you've specified as the document root in the Apache config file `httpd.conf`. Additionally, the **public** directory within your project folder must be set as the root directory from where the Apache should serve from. This can be accomplished with a *virtual host*. Below is an example of a configured in `httpd-vhost.conf`:
 
 [source,groovy]
 ----
@@ -52,6 +52,18 @@ The folder of your project must reside inside htdocs and the public directory wi
     DocumentRoot "path/to/your/new_folder/public"
     ServerName your_project.tld
 </VirtualHost>
+----
+
+Note: The Apache web server requires a restart whenever you modify its configuration.
+
+=== Windows hosts file
+
+The domain **your_project.tld** must be added to the Windows hosts file. This file is located here: `C:\Windows\System32\drivers\etc`. You can open and edit it in any text editor.
+
+[source,groovy]
+----
+...
+127.0.0.1 your_project.tld
 ----
 
 === Rewriting
