@@ -77,5 +77,5 @@ To enable search engine friendly URLs, the rewrite module (mod_rewrite) of the A
 url_rewriting = 1
 ----
 
-URL rewiritng:
+=== Result
 `your_domain.tld/?mod=welcome` -> `your_domain.tld/welcome.html`
