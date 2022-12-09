@@ -18,11 +18,11 @@ Templates are HTML snippets that contain markers and slices. A template of a mod
     <tbody>
           <!-- {{SLICE_ROWS}} begin -->
           <tr>
-              <th scope="row">##UID##</th>
-              <td>##NAME##</td>
-              <td>##AGE##</td>
-              <td>##CITY##</td>
-              <td>##COUNTRY##</td>
+              <th scope="row">[[UID]]</th>
+              <td>[[NAME]]</td>
+              <td>[[AGE]]</td>
+              <td>[[CITY]]</td>
+              <td>[[COUNTRY]]</td>
           </tr>
           <!-- {{SLICE_ROWS}} end -->
      </tbody>
@@ -32,27 +32,21 @@ Templates are HTML snippets that contain markers and slices. A template of a mod
 Markers
 -------
 
-Markers are placeholders that will be replaced with dynamic content. 
-
-You can shape markers as you like. Here are some suggestions:
+Markers are placeholders. They'll be replaced with dynamic content when the HTML template gets parsed. A marker is surrounded by double square brackets, like so:
 
 [source,groovy]
 ----
- ##MARKER##
- {{MARKER}}
- ***MARKER***
+ [[MARKER]]
 ----
 
-I recommend the double-hashtags, but it´s up to you. The decisive factor is that the marker matches its definition in the controller. In the template at the beginning of this page I use both curly braces and hashtags. In this way I distinguish between sections (slices) and simple placeholders (markers).
-
-You assign content to the markers in the controllers `build()` method:
+You assign content to markers in the controllers `build()` method:
 
 [source,groovy]
 ----
 $m = [];
-$m["##MARKER##"] = "You are beautiful!";
+$m["[[MARKER]]"] = "You are beautiful!";
 // or
-$m["{{MARKER}}"] = "You are beautiful!";
+$m["[[MARKER]]"] = "<div class='text-bold'>You are beautiful!</div>";
 ----
 
 The controller will render the markers when you inject them into the `parse()` method of the template object:
@@ -65,17 +59,17 @@ return $this->getTemplate()->parse($m);
 Slices
 ------
 
-A slice is an HTML Snippet within a template. It is defined by two markers, one at the beginning and one at the end. Both slice-markers are included in comments, so they do not interrupt the HTML:
+A slice is an HTML segment within a template. It is defined by two markers, one at the beginning and one at the end of the segment. Both slice-markers are wrapped twice in curly braces and are included in comments, so they aren't interrupting the HTML:
 
 [source,groovy]
 ----
 <!-- {{SLICE_ROWS}} begin -->
 <tr>
-    <th scope="row">##UID##</th>
-    <td>##NAME##</td>
-    <td>##AGE##</td>
-    <td>##CITY##</td>
-    <td>##COUNTRY##</td>
+    <th scope="row">[[UID]]</th>
+    <td>[[NAME]]</td>
+    <td>[[AGE]]</td>
+    <td>[[CITY]]</td>
+    <td>[[COUNTRY]]</td>
 </tr>
 <!-- {{SLICE_ROWS}} end -->
 ----
@@ -98,11 +92,11 @@ $s["{{SLICE_ROWS}}"] = "";
 // Iterate through data:
 while ($Item = $this->YourService->next()) {
      $sm = [
-         "##UID##" => $Item->getProperty("uid"),
-         "##NAME##" => $Item->getProperty("name"),
-         "##AGE##" => $Item->getProperty("age"),
-         "##CITY##" => $Item->getProperty("city"),
-         "##COUNTRY##" => $Item->getProperty("country")
+         "[[UID]]" => $Item->getProperty("uid"),
+         "[[NAME]]" => $Item->getProperty("name"),
+         "[[AGE]]" => $Item->getProperty("age"),
+         "[[CITY]]" => $Item->getProperty("city"),
+         "[[COUNTRY]]" => $Item->getProperty("country")
     ];
      
     // Parse the slice and assign it to the slices array:
@@ -130,7 +124,7 @@ An alternative way to work with slices is to outsource the HTML snippets to thei
           </tr>
     </thead>
     <tbody>
-          ##SLICE_ROWS##
+          [[SLICE_ROWS]]
     </tbody>
 </table>
 ----
@@ -140,11 +134,11 @@ An alternative way to work with slices is to outsource the HTML snippets to thei
 <!-- Content of slice template "your_module.rows.html" -->
 
 <tr>
-    <th scope="row">##UID##</th>
-    <td>##NAME##</td>
-    <td>##AGE##</td>
-    <td>##CITY##</td>
-    <td>##COUNTRY##</td>
+    <th scope="row">[[UID]]</th>
+    <td>[[NAME]]</td>
+    <td>[[AGE]]</td>
+    <td>[[CITY]]</td>
+    <td>[[COUNTRY]]</td>
 </tr>
 ----
 
@@ -160,15 +154,15 @@ $m = [];
 // Iterate through data:
 foreach ($Item = $this->YourService->next()) {
      $sm = [
-         "##UID##" => $Item->getProperty("uid"),
-         "##NAME##" => $Item->getProperty("name"),
-         "##AGE##" => $Item->getProperty("age"),
-         "##CITY##" => $Item->getProperty("city"),
-         "##COUNTRY##" => $Item->getProperty("country")
+         "[[UID]]" => $Item->getProperty("uid"),
+         "[[NAME]]" => $Item->getProperty("name"),
+         "[[AGE]]" => $Item->getProperty("age"),
+         "[[CITY]]" => $Item->getProperty("city"),
+         "[[COUNTRY]]" => $Item->getProperty("country")
     ];
      .    
     // Parse the slice and assign it to the markers array:
-    $m["##SLICE_ROWS##"] .= $slice->parse($sm);
+    $m["[[SLICE_ROWS]]"] .= $slice->parse($sm);
 }
  .    
 return $this->getTemplate()->parse($m);
