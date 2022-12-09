@@ -21,6 +21,9 @@ With a _service_ you can access and manipulate data in a MySQL database in an ea
 + 
 [source,groovy]
 ----
+use makeUp\lib\attributes\Data;
+
+...
 #[Data(
     table: 'table_name',
     key: 'unique_id',
@@ -32,6 +35,9 @@ With a _service_ you can access and manipulate data in a MySQL database in an ea
 + 
 [source,groovy]
 ----
+use makeUp\lib\attributes\Inject;
+
+...
 #[Inject('YourService')]
 private $YourService;
 ----
