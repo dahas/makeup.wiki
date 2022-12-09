@@ -6,9 +6,11 @@
 When developing your app, you follow a three-step principle: **Build -> Parse -> Render**. Take a look at this function, which is present in every module in one way or another:
 
 ```
+// controller/demo.php
+
 public function build() : string
 {
-    $html = $this->getTemplate()->parse();
+    $html = $this->getTemplate('demo.html')->parse();
     return $this->render($html);
 }
 ```
