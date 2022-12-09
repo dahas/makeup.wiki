@@ -49,7 +49,7 @@ $m["[[MARKER]]"] = "You are beautiful!";
 $m["[[MARKER]]"] = "<div class='text-bold'>You are beautiful!</div>";
 ----
 
-The controller will render the markers when you inject them into the `parse()` method of the template object:
+Most of the time you''ll retrieve the content for the markers from a database. The controller will render the markers when you inject them into the `parse()` method of the template object:
 
 [source,groovy]
 ----
