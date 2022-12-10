@@ -11,7 +11,7 @@ $ npm install -g node-sass
 
 == Customise
 
-To start customising have a look into the public/sass folder. There you´ll find the following files:
+To start customising have a look into the makeup/sass folder. There you´ll find the following files:
 [source,groovy]
 ----
 public
