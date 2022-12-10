@@ -32,7 +32,7 @@ After the installation finished successfully you should see some files and two f
 Let´s test your app with the build in web server:
 [source,groovy]
 ----
-$ makeup --serve
+$ makeup --php
 ----
 Open your web browser, enter http://localhost:2400 and check, whether your app is running correctly or not.
 
