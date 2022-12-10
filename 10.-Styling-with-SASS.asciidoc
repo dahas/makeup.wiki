@@ -32,5 +32,5 @@ So we do not have to generate the changes every time manually we add the watcher
 
 [source,groovy]
 ----
-$ makeup --sass-watch
+$ makeup --sass
 ----
