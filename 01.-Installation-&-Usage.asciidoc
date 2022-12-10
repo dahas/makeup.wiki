@@ -63,7 +63,7 @@ The domain **your_project.tld** must be added to the Windows hosts file. This fi
 [source,groovy]
 ----
 ...
-127.0.0.1 your_project.tld
+127.0.0.1    your_project.tld
 ----
 
 === Rewriting
