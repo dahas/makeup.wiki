@@ -53,7 +53,7 @@ your_module
 + 
 When you reload your web browser you´ll notice that the menu has a new item. So your module is now accessible like a regular webpage. + 
 + 
-Learn more about menus here: https://github.com/dahas/makeup2/wiki/08.-Creating-complex-menus[Creating complex menus]
+Learn more about menus here: https://github.com/dahas/makeup2/wiki/08.-Creating-the-navigation-menus[Creating the navigation menu]
 
 Components of a module
 ----------------------
