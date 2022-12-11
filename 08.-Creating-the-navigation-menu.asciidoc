@@ -1,105 +1,58 @@
-== Extend the main menu
-
 Important: When extending or modifying the menu and the developer mode in app.ini is turned off the session must be renewed.
+
+== The two levels of the menu
+
+==== 1. Horizontal (always visible)
+
+That is the first level. Those menu items appear in the navigation bar. The following parameters can be used to configure a menu item on the first level:
+
+* *text* (The title of the menu item)
+* *module* (Which module to call on click)
+* *icon* (A symbol that appears before the text)
+* *submenu* (Is the anchor for a second level drop down menu)
+
+==== 2. Vertical (initially hidden)
+
+That is the sub menu. Items in the sub menu appear when you have a drop down in the first level and you have clicked on it. Following parameters can be used to set up a sub menu item:
+
+* *text* (The title of the sub menu item)
+* *module* (Which module to call on click)
+* *icon* (A symbol that appears before the text)
+* *separate* (Draws a line ahead of the item)
+* *header* (Can be used to group a set of sub menu items)
+
+== Configuration Example
 
 To let a module appear as an item in the main menu, all you have to do is to set a unique number for its position and a text in its config file:
 
 [source,groovy]
 ----
-; your_module.ini
+// menu.json
 
-[menu]
-position = 70
-text = "Your great module!"
+[
+    {
+        "text": "Home",
+        "module": "index",
+        "icon": "home"
+    },
+    {
+        "text": "Products",
+        "submenu": [
+            {
+                "text": "Skincare",
+                "module": ""
+            },
+            {
+                "separate": true,
+                "header": "Perfume",
+                "text": "Men",
+                "module": "perfume_men"
+            },
+            {
+                "text": "Women",
+                "module": "perfume_women"
+            }
+        ]
+    }
+]
 ----
-
-== Add an icon to a menu item
-
-The icons from *Font-Awesome* are included in *makeUp 2.0*. Just supply the name of the icon. (See also: https://fontawesome.com/icons?d=gallery&m=free):
-
-[source,groovy]
-----
-; your_module.ini
-
-[menu]
-position = 70
-text = "Your great module!"
-icon = "thumbs-up"
-----
-
-== Create a submenu
-
-If you want to create a submenu for a menu item, do the following:
-
-[source,groovy]
-----
-; your_submodule_a.ini
-
-[menu]
-position = 710
-text = "This is the first sub item"
-submenu_of = "your_module"
-----
-
-[source,groovy]
-----
-; your_submodule_b.ini
-
-[menu]
-position = 720
-text = "This is the second sub item"
-submenu_of = "your_module"
-----
-
-TIP: It´s best practice to use the first digit of the main items position to track the relation and use a count in tens for the subitems position.
-
-There are no hierarchical limits when building a complex menu. This means that each submenu item can have its own submenu. But this is not part of *Bootstrap* by default. So you have to include extra CSS for multilevel drop-down support.
-
-== Adding a header to a submenu
-
-Add a header with the `header` parameter. The header appears above the item in which module you defined it:
-
-[source,groovy]
-----
-; your_submodule_a.ini
-
-[menu]
-position = 710
-text = "This is the first sub item"
-header = "This is a header"
-submenu_of = "your_module"
-----
-
-== Splitting a submenu into sections
-
-Add a separator with the `separate` parameter. A horizontal line appears above the item in which module you defined it:
-
-[source,groovy]
-----
-; your_submodule_b.ini
-
-[menu]
-position = 720
-text = "This is the second sub item"
-separate = 1
-submenu_of = "your_module"
-----
-
-== Anchor items
-
-Sometimes you may want a menu item to just act like an anchor for a submenu. So you don´t need the "Open" option as first item in the drop-down. To achieve this you can either change the `type` of an already existing module in the `mod_settings` to _MENU_ ...
-
-[source,groovy]
-----
-[mod_settings]
-type = "MENU"
-----
-
-or you create a special module of type _MENU_ like this:
-
-[source,groovy]
-----
-$ makeup --create-module // Follow the instructions
-----
-
-An anchor menu item only makes sense when it has a submenu. For this reason it won´t show up as long as the associated drop-down is empty.
