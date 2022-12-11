@@ -1,37 +1,32 @@
 == Pre-built modules
 
-There are a few modules integrated in *makeUp*, which you can use and modify to fit your needs. Here is a short description of what each module does:
+There are a few ready to use modules. Here is a short description of what each one does:
 
 === Index
-
-The section of the app that contains the default homepage.
+Contains the content of the homepage.
 
 === Navigation
-
-Creates the bootstrap navigation bar. 
+Creates the bootstrap navigation bar and menu items. 
 
 === Authentication
-
-Integration of a sign in form in two variants: small form for the navigation bar and a standard form for a login page. 
+Integration of a simple sign in form. 
 
 === Registration
+A registration form. (Requires a database)
 
-A registration form. 
-
-=== Language selector (Type: CONTENT)
-
-Drop down button to change the language in the navigation bar. 
+=== Language selector
+A drop down button to change the language of the App. 
 
 == Create your own module
 
-1. From within the directory of your project use the CLI to create a module. Give your module a unique name and make sure a module with the same name doesn´t already exist: + 
+1. In your projects root directory use the CLI to create a module. Follow the instructions in the terminal: + 
 + 
 [source,groovy]
 ----
 $ makeup --create-module
 ----
 + 
-1. Follow the instructions in the terminal. If all files and folders have been created successfully and your module is of type _page_ or _content_ it will have the following structure: + 
+1. If all files and folders have been created successfully your module will have the following structure: + 
 + 
 [source,groovy]
 ----
@@ -43,22 +38,17 @@ your_module
 |-- view
 |   |-- your_module.html
 ----
-If you have noticed any errors it probably has to do with permissions. Remove the folder of the currently created module, set the appropriate permissions and create the module again. In case you are working on a Linux distribution run the following command: + 
+
+1. Open your app in the browser and add `?mod=your_module` (or in case of rewriting `/your_module.html`) to the URL to check if it´s working correctly.
+
+1. Back in your IDE open the file `menu.json` which is loacated in the makeup folder. Create a menu item for your module like shown below, Make sure it is on the same level as the *index* module: + 
 + 
 [source,groovy]
 ----
-$ sudo chmod 777 makeup/modules/app/modules
-----
-
-1. Open your app in the browser and add `?mod=your_module` (or in case of rewriting `/your_module/`) to the URL to check if it´s working correctly.
-
-1. Back in your IDE open the config file of your module which you´ll find here: `makeup/modules/your_module/config/your_module.ini`. Change the menu section like shown below: + 
-+ 
-[source,groovy]
-----
-[menu]
-position = 20
-text = "Your great Module!"
+{
+    "text": "Your Module",
+    "module": "your_module"
+}
 ----
 + 
 When you reload your web browser you´ll notice that the menu has a new item. So your module is now accessible like a regular webpage. + 
