@@ -57,8 +57,8 @@ Sometimes you have to set a string in the ini file of a module. For example when
 
 [source,groovy]
 ----
-[menu]
+[page_settings]
 ...
-text = *menu_item ; Resource is taken from lang/xx.json
+title = *page_title ; Resource is taken from lang/xx.json
 ----
 
