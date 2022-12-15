@@ -1,29 +1,46 @@
-Important: When extending or modifying the menu and the developer mode in app.ini is turned off the session must be renewed.
+Important: When extending or modifying the menu and the developer mode in `app.ini` is turned off the session must be renewed.
 
-== The two levels of the menu
+== Configuration
 
-==== 1. Horizontal (always visible)
+==== Menu item
 
-That is the first level. Those menu items appear in the navigation bar. The following parameters can be used to configure a menu item on the first level:
+The following parameters can be used to configure a menu item in `menu.json`:
+- *text* (The title of the menu item)
+- *module* (Which module to call on click)
+- *icon* (A symbol that appears before the text)
+- *submenu* (Is the anchor for a second level drop down menu)
 
-* *text* (The title of the menu item)
-* *module* (Which module to call on click)
-* *icon* (A symbol that appears before the text)
-* *submenu* (Is the anchor for a second level drop down menu)
+[source,groovy]
+```
+{
+    "text": "Home",
+    "module": "index",
+    "icon": "home",
+    "submenu": []
+}
+```
 
-==== 2. Vertical (initially hidden)
+==== Separator
+A separator draws a thin line between vertically aligned menu items.
 
-That is the sub menu. Items in the sub menu appear when you have a drop down in the first level and you have clicked on it. Following parameters can be used to set up a sub menu item:
+[source,groovy]
+```
+{
+    "separate": true
+}
+```
 
-* *text* (The title of the sub menu item)
-* *module* (Which module to call on click)
-* *icon* (A symbol that appears before the text)
-* *separate* (Draws a line ahead of the item)
-* *header* (Can be used to group a set of sub menu items)
+==== Header
+With a header you can group multiple vertically aligned menu items.
+
+[source,groovy]
+```
+{
+    "header": "Your Header Text"
+}
+```
 
 == Configuration Example
-
-To let a module appear as an item in the main menu, all you have to do is to set a unique number for its position and a text in its config file:
 
 [source,groovy]
 ----
@@ -40,19 +57,29 @@ To let a module appear as an item in the main menu, all you have to do is to set
         "submenu": [
             {
                 "text": "Skincare",
-                "module": ""
+                "module": "skincare"
             },
             {
-                "separate": true,
-                "header": "Perfume",
+                "separate": true
+            },
+            {
+                "header": "Perfume"
+            },
+            {
                 "text": "Men",
-                "module": "perfume_men"
+                "module": "perfume_men",
+                "protected": 1
             },
             {
                 "text": "Women",
                 "module": "perfume_women"
             }
         ]
+    },
+    {
+        "text": "Top Secret!",
+        "module": "secret",
+        "protected": 1
     }
 ]
 ----
