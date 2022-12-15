@@ -81,7 +81,7 @@ With the `getSlice()` method of the template object you create the slice object 
 $slice = $this->getTemplate()->getSlice("{{SLICE_ROWS}}");
 ----
 
-Then you render the slice and inject it to the template:
+Then you parse the slice and inject it into the template:
 
 [source,groovy]
 ----
