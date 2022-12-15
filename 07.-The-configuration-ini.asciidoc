@@ -35,6 +35,7 @@ These settings affect the module in which ini file they are set.
 |======================================================
 Key, Values, Default, Type, Description
 **type**, "PAGE, MENU", "PAGE", STRING, Set to "MENU" if module shall be an anchor for a drop-down without content.
+**protected**, "0, 1",0,INT,If 1 user must be signed in.
 |======================================================
 
 === [page_settings]
@@ -45,22 +46,6 @@ Key, Values, Default, Type, Description
 Key,Values,Default,Type,Description
 **html_lang**, "","en",STRING,HTML language definition.
 **title**, "","",STRING,Content of the title tag.
-**protected**, "0, 1",0,INT,If 1 user must be signed in.
-|======================================================
-
-=== [menu]
-
-[grid="rows",format="csv"]
-[options="header",cols="<,<,<,<,<"]
-|======================================================
-Key,Values,Default,Type,Description
-**position**, "",100,INT,"Order of the menu item (unique, required)."
-**text**, "","",STRING,Displayed text in the menu
-**icon**, "","",STRING,Icon name. (Check out: https://fontawesome.com/icons?d=gallery&m=free)
-**route**,"","",STRING, Custom route. Either path or parameters.
-**submenu_of**,"","",STRING,The menu item under which this module should be inserted.
-**separate**, "0, 1",0,INT,Adds a horizontal line above the item.
-**header**,"","",STRING,Adds a header between this item and the separator.
 |======================================================
 
 === [metatags]
