@@ -1,1 +1,8 @@
-To be done ...
+== Authentication
+*makeUp* has originally a very basic authentication system. Although it does not require a database it is still pretty safe. 
+
+== Protection
+You can mark modules as "protected". Thus their content is only visible for users that are logged in. You have to consider two steps:
+
+1. Either mark the module as protected during its creation with the *cli*, or set the "protected" parameter to "1" in its config.ini afterwards. 
+2. Will your protected module appear in the menu you should set `"protected": "1"` in the `menu.json` file so that menu item will be hidden for unauthorized users.
