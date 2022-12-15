@@ -5,10 +5,11 @@ Important: When extending or modifying the menu and the developer mode in `app.i
 ==== Menu item
 
 The following parameters can be used to configure a menu item in `menu.json`:
-- *text* (The title of the menu item)
-- *module* (Which module to call on click)
-- *icon* (A symbol that appears before the text)
-- *submenu* (Is the anchor for a second level drop down menu)
+* *text* (The title of the menu item)
+* *module* (Which module to call on click)
+* *protected* (0 or 1 to hide while not logged in)
+* *icon* (A symbol that appears before the text)
+* *submenu* (Is the anchor for a second level drop down menu)
 
 [source,groovy]
 ```
