@@ -79,7 +79,7 @@ $html = $YourModule->build();
 Usually you would assign the rendered result to a marker in the template. Read about this in the section https://github.com/dahas/makeup2/wiki/05.-Templates,-Markers-&-Slices[Templates, Markers & Slices].
 
 Nesting Modules
-------------------------------
+---------------
 You can force the rendering of a module to either be JSON or HTML. However, having a nested module within another module you have to render it as HTML only. Therefore provide "html" as the second argument in the `create()` function to force the rendering of HTML.
 
 [source,groovy]
