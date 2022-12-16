@@ -9,10 +9,7 @@ Contains the content of the homepage.
 Creates the bootstrap navigation bar and menu items. 
 
 === Authentication
-Integration of a simple sign in form. 
-
-=== Registration
-A registration form. (Requires a database)
+Integration of a simple sign in and registration form. (No DB required)
 
 === Language selector
 A drop down button to change the language of the App. 
@@ -80,6 +77,15 @@ $html = $YourModule->build();
 ----
 + 
 Usually you would assign the rendered result to a marker in the template. Read about this in the section https://github.com/dahas/makeup2/wiki/05.-Templates,-Markers-&-Slices[Templates, Markers & Slices].
+
+Using a Module within a Module
+------------------------------
+You can force the rendering of a module to either be JSON or HTML. However, having a nested module within another module you have to render it as HTML. Therefore provide "html" as the second argument in the `create()` function.
+
+[source,groovy]
+----
+$m["[[YOUR_MODULE]]"] = Module::create("your_module", "html")->build();
+----
 
 Tasks
 -----
