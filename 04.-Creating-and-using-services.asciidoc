@@ -53,7 +53,7 @@ Before iterating through a recordset, the data must have been read. Copy and pas
 
 [source,groovy]
 ----
-$this->YourService->read(); 
+$this->YourService->read(where: "deleted=0"); 
 ----
 Now you can iterate using the `next()` method.
 
