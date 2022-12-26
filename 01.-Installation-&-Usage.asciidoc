@@ -2,7 +2,7 @@
 *makeUp 2.0* comes with a CLI which you use to install the framework. To install the CLI globally enter the following command in a console like Powershell: + 
 [source,groovy]
 ----
-npm i -g makeup-cli
+$ sudo npm i -g makeup-cli
 ----
 If you have trouble running this command, it probably has to do with a missing https://nodejs.org[NodeJS] installation. Please download NodeJS from here https://nodejs.org, install it and repeat this step.
 
@@ -10,7 +10,7 @@ If you have trouble running this command, it probably has to do with a missing h
 For CSS pre-processing *makeUp 2.0* uses SASS. Even if you have SASS installed already, you probably have to install node-sass for the framework to work correctly: + 
 [source,groovy]
 ----
-npm i -g node-sass
+$ sudo npm i -g node-sass
 ----
 
 == Create your project
