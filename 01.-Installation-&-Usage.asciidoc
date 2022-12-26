@@ -17,7 +17,7 @@ $ sudo npm i -g node-sass
 Create a new empty folder for your project and open it in your favorite IDE:
 [source,groovy]
 ----
-$ mkdir path/to/your/new_folder
+$ sudo mkdir path/to/your/new_folder
 ----
 
 == Install the framework and dependencies
@@ -37,45 +37,3 @@ $ makeup --php
 Open your web browser, enter http://localhost:2400 and check, whether your app is running correctly or not.
 
 _Hint: If you encounter an error regarding PHP at this point, please make sure PHP (8.1 or above) is properly installed and its PATH variable is set correctly. ($ php -v)_
-
-== Search engine friendly URLs
-
-In order to benefit from URL rewriting, you have to run your app on an Apache web server. Next comes a description how your local environment has to be set up.
-
-=== Document root
-
-The folder of your project must either reside in **htdocs** or in a folder that you've specified as the document root in the Apache config file `httpd.conf`. Additionally, the **public** directory within your project folder must be set as the root directory from where the Apache should serve from. This can be accomplished with a *virtual host*:
-
-[source,groovy]
-----
-<VirtualHost *:80>
-    DocumentRoot "path/to/your/project/public"
-    ServerName your_project.tld
-</VirtualHost>
-----
-
-Note: The Apache web server requires a restart whenever you modify its configuration.
-
-=== Windows hosts file
-
-The domain **your_project.tld** must be added to the Windows hosts file. This file is located here: `C:\Windows\System32\drivers\etc`. You can open and edit it in any text editor.
-
-[source,groovy]
-----
-...
-127.0.0.1    your_project.tld
-----
-
-=== Rewriting
-
-To enable search engine friendly URLs, the rewrite module (mod_rewrite) of the Apache must be enabled. Then you can set the flag for rewriting in *makup/app/config/app.ini* to 1:
-
-[source,groovy]
-----
-[app_settings]
-...
-url_rewriting = 1
-----
-
-=== Result
-`your_domain.tld/?mod=welcome` -> `your_domain.tld/welcome.html`
