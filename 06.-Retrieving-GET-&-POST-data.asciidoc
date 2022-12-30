@@ -2,7 +2,7 @@ GET and POST vars are filtered and sanitised by default. So it is highly recomme
 
 [source,groovy]
 ----
-public function addUser(): string
+public function task(): string
 {
     $data = $this->requestData();
     print_r($data);
