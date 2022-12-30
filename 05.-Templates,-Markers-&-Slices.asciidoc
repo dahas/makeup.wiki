@@ -172,5 +172,5 @@ return $this->getTemplate()->parse($m);
 Sometimes you want to include a module in another module. Use the below snippet to prepare your module for 2-way-rendering. The div with the attribute `data-mod="module_name"` is a wrapper for asynchronously updating the module.
 
 ```
-<div data-mod="module_name">[[YOUR_MODULE]]</div>
+<div data-mod="YourModule">[[YOUR_MODULE]]</div>
 ```
