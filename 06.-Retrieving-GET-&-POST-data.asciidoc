@@ -1,10 +1,10 @@
-GET and POST vars are filtered and sanitised by default. So it is highly recommended to *NOT USE* them in your code. Please use the following function to access their values:
+GET and POST vars are filtered and sanitised by default. So it is highly recommended to *NOT USE* them in your code. Please use `requestData()` to access their values:
 
 [source,groovy]
 ----
 public function addUser(): string
 {
-    $params = $this->GetParameters();
+    $params = $this->requestData();
     print_r($params);
 }
 ----
