@@ -27,9 +27,11 @@ Follow the instructions in the terminal.
 app
 |-- modules
 |   |-- YourModule
-|   |   | --YourModule.ini
-|   |   | --YourModule.php
-|   |   | --YourModule.html
+|   |   | -- YourModule.ini
+|   |   | -- YourModule.php
+|   |   | -- YourModule.html
+|   |-- AnotherModule
+|   |   | -- ...
 |-- App.ini
 |-- ...
 ----
