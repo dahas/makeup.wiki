@@ -1,90 +1,79 @@
+Modules are the components which you use to build your application. A Module can be the complete content of a page or only a single function.
+
 == Pre-built modules
 
 There are a few ready to use modules. Here is a short description of what each one does:
 
-=== Index
-Contains the content of the homepage.
-
-=== Navigation
-Creates the bootstrap navigation bar and menu items. 
-
-=== Authentication
-Integration of a simple sign in and registration form. (No DB required)
-
-=== Language selector
-A drop down button to change the language of the App. 
+* *Home*: Contains the content of the homepage.
+* *Navigation*: Creates the bootstrap navigation bar and menu items. 
+* *Authentication*: Integration of a simple sign in and registration form. (No DB required)
+* *Language*: A drop down button to change the language of the App. 
 
 == Create your own module
 
-1. In your projects root directory use the CLI to create a module. Follow the instructions in the terminal: + 
+1. In your projects root directory use the CLI to create a module: + 
 + 
 [source,groovy]
 ----
-$ makeup --create-module
+$ makeup -m
 ----
+Follow the instructions in the terminal.
+
 + 
-1. If all files and folders have been created successfully your module will have the following structure: + 
+1. If the Module has been created successfully you'll find three files in `app/modules/YourModule`: + 
 + 
 [source,groovy]
 ----
-your_module
-|-- config
-|   |-- your_module.ini
-|-- controller
-|   |-- your_module.php
-|-- view
-|   |-- your_module.html
+app
+|-- modules
+|   |-- YourModule
+|   |   | --YourModule.ini
+|   |   | --YourModule.php
+|   |   | --YourModule.html
+|-- App.ini
+|-- ...
 ----
 
-1. Open your app in the browser and add `?mod=your_module` (or in case of rewriting `/your_module.html`) to the URL to check if it´s working correctly.
+1. Open your app in the browser and extend the local URL with `/YourModule`: `http://localhost:2400/YourModule`. Now let us make your Module accessible from the menu and treat it like a page.
 
-1. Back in your IDE open the file `menu.json` which is loacated in the makeup folder. Create a menu item for your module like shown below, Make sure it is on the same level as the *index* module: + 
+1. Back in your IDE open the file `menu.json` which is loacated in the `makeup` folder. Create a menu item for your module like shown below, Make sure it is on the same level as the *Home* module: + 
 + 
 [source,groovy]
 ----
 {
     "text": "Your Module",
-    "module": "your_module"
+    "module": "YourModule"
 }
 ----
 + 
-When you reload your web browser you´ll notice that the menu has a new item. So your module is now accessible like a regular webpage. + 
+When you reload your web browser you´ll notice that the menu has a new item. Click on it and the content of your Module will appear in the content section of the page. + 
 + 
 Learn more about menus here: https://github.com/dahas/makeup2/wiki/08.-Creating-the-navigation-menu[Creating the navigation menu]
 
-Components of a module
+Components of a Module
 ----------------------
 
-A module at least consists of an INI configuration file, an HTML template and a PHP controller. Sometimes a module requires additional files (e.g. JavaScripts, CSS files, Images, etc.). Place these files in its secific folder under `public/resources`.
+A module at least consists of an INI configuration file, an HTML template and a PHP controller. Sometimes a module requires additional files (e.g. JavaScripts, CSS files, Images, etc.). Put these files into `public/resources` and include them in `App.ini`.
 
-Using a module
+Using a Module
 --------------
 
-If you look in the app folder and its controller file, you will notice that the app itself is just a module. In fact, every module has the power to behave like a standalone application, with a completely independent template. But for the most purposes it's best practice to let the app be the main module with the basic template.
-
-It is possible to use a module in two different ways: 
-
-1. *Standalone* + 
-A standalone module is of type PAGE and runs in the browser by adding `?app=nowrap&mod=your_module` (or in case of rewriting `/nowrap/your_module/`) to the URL. The `app=nowrap` parameter avoids the module being rendered as a subset of the app. 
-
-2. *As an extension* + 
-You can extend modules of type PAGE with as many other modules of type CONTENT as you like. Just create extending modules inside the `build()` method of the current module: + 
-+ 
+Often you will use Modules in other Modules. Here is how you create a Module programmatically and return its content: + 
 [source,groovy]
 ----
-$YourModule = Module::create("your_module");
+$YourModule = Module::create("YourModule");
 $html = $YourModule->build();
 ----
-+ 
-Usually you would assign the rendered result to a marker in the template. Read about this in the section https://github.com/dahas/makeup2/wiki/05.-Templates,-Markers-&-Slices[Templates, Markers & Slices].
-
-Nesting Modules
----------------
-You can force the rendering of a module to either be JSON or HTML. However, having a nested module within another module you have to render it as HTML only. Therefore provide "html" as the second argument in the `create()` function to force the rendering of HTML.
+This could also be written as a one-liner:
+[source,groovy]
+----
+$html = Module::create("YourModule")->build();
+----
+Usually you would assign the returned HTML to a marker in the template. Read about this in the section https://github.com/dahas/makeup2/wiki/05.-Templates,-Markers-&-Slices[Templates, Markers & Slices].
 
 [source,groovy]
 ----
-$m["[[YOUR_MODULE]]"] = Module::create("your_module", "html")->build();
+$m["[[YOUR_MODULE]]"] = Module::create("YourModule")->build();
 ----
 
 Tasks
@@ -110,13 +99,12 @@ public function yourTask()
 Tasks can be executed in two different ways: 
 
 1. *In the front-end* + 
-A task will be executed in the browser by adding `?app=nowrap&mod=your_module&task=yourTask` (or in case of rewriting `/nowrap/your_module/yourTask/`) to the URL. If what your task returns will be wrapped in the apps template depends on the first parameter of the URI: you can choose between "wrap" or "nowrap". You must specify one of the two!
+A task will be executed in the browser by adding `/YourModule/yourTask` to the URL. 
 
 2. *In the back-end* + 
 Just instantiate your module in another module and call the method of the task: + 
 + 
 [source,groovy]
 ----
-$YourModule = Module::create("your_module");
-$result = $YourModule->yourTask();
+$result = Module::create("YourModule")->yourTask();
 ----
