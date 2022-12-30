@@ -4,8 +4,8 @@ GET and POST vars are filtered and sanitised by default. So it is highly recomme
 ----
 public function addUser(): string
 {
-    $params = $this->requestData();
-    print_r($params);
+    $data = $this->requestData();
+    print_r($data);
 }
 ----
 
