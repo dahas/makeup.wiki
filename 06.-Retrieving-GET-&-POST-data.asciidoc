@@ -1,4 +1,4 @@
-Query strings and submitted form data are filtered and sanitised by default. So it is highly recommended to *NOT USE* GET, POST or REQUEST vars in your code. All you have to do is use the following function to access the values of the parameters:
+Query strings and submitted form data are filtered and sanitised by default. So it is highly recommended to *NOT USE* GET, POST or REQUEST vars in your code. Please use the following function to access the values of the parameters:
 
 [source,groovy]
 ----
