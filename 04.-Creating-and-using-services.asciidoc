@@ -84,7 +84,7 @@ $Item = $this->YourService->getByKey("age", 27);
 
 === Create a new item
 
-You add a new item to the collection and store it in the database with the `create()` method. The method expects the values as arguments in the order of the columns as configured and without the unique id: 
+You add a new item to the collection and store it in the database with the `create()` method. The method expects the values as arguments in the same order as defined in the *Data Attribute* and WITHOUT the *Key* (unique_id): 
 
 [source,groovy]
 ----
