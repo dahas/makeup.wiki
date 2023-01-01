@@ -1,20 +1,20 @@
 Create a sample database
 ------------------------
 
-There is a SQL file `sample_database.sql` in the makeup folder. Execute this file in your favourite MySQL workbench or in PhpMyAdmin. It will create the sample database `makeup`.
+There is a SQL file `SampleDB.sql` in the makeup folder. It will create the MySQL sample database `makeup`.
 
 Database configuration
 ----------------------
 
-In `makeup/app/config/` open the `app.ini` file. Scroll down to the database section and set it up correctly like shown below:
+In `makeup/app/config/` open the `App.ini` file. Scroll down to the database section and set it up correctly like shown below:
 
 [source,groovy]
 ----
 ; Database settings
 [database]
-host = "localhost" // Change this accordingly
-username = "root" // Change this accordingly
-password = "" // Change this accordingly
+host = "localhost"
+username = "root"
+password = "password"
 db_name = "makeup"
 charset = "utf8"
 ----
@@ -22,19 +22,14 @@ charset = "utf8"
 Connect the controller with the database
 ----------------------------------------
 
-TIP: This section is for better understanding only. The recommended way to use the database is described in https://github.com/dahas/makeup2/wiki/04.-Creating-and-using-services[Creating and using services].
+TIP: This section is for completeness only. The recommended way to use the database is described in https://github.com/dahas/makeup2/wiki/04.-Creating-and-using-services[Creating and using services].
 
-1. Open the controller file of a module that should access the database and incude the database library: + 
+1. This is how you create an instance of the database in a Module: + 
 + 
 [source,groovy]
 ----
 use makeup\lib\DB;
-----
 
-1. Create the database singleton in the `build()` method of the controller: + 
-+ 
-[source,groovy]
-----
 protected function build($modName = "") : string
 {
     // ...
@@ -60,7 +55,6 @@ protected function build($modName = "") : string
 
 ----
 + 
-Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `select()` method.
 
 1. This is how you get the amount of rows in a recordset: + 
 + 
@@ -107,8 +101,6 @@ protected function build($modName = "") : string
 
 ----
 
-Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `update()` method.
-
 Create a record
 ---------------
 
@@ -128,8 +120,6 @@ protected function build($modName = "") : string
 
 ----
 
-Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `insert()` method.
-
 Delete a record
 ---------------
 
@@ -147,5 +137,3 @@ protected function build($modName = "") : string
 }
 
 ----
-
-Check the https://github.com/dahas/makeup2/wiki/API-Documentation[API Documentation] to learn more about the `delete()` method.
