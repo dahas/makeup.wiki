@@ -88,7 +88,10 @@ You add a new item to the collection and store it in the database with the `crea
 
 [source,groovy]
 ----
-$Item = $this->YourService->create("Kimberly McGrath", 19, "Dublin", "Ireland"); 
+$Item = $this->YourService->create(); 
+$Item->setProperty("name", "Kimberly McGrath");
+$Item->setProperty("age", 23);
+$Item->store();
 ----
 
 === Update an existing item
@@ -99,7 +102,7 @@ You modify properties of an item with the setProperty() method. To store those m
 ----
 $Item = $this->YourService->getByUniqueId(4);
 if ($Item) {
-    $Item->setProperty("city", "Marsailles");  // With `setProperty()` you modify the value of a specific column.
+    $Item->setProperty("city", "Marsailles");
     $Item->setProperty("country", "France");
     $Item->update();
 } 
