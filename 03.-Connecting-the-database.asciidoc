@@ -6,7 +6,7 @@ There is a SQL file `SampleDB.sql` in the makeup folder. It will create the MySQ
 Database configuration
 ----------------------
 
-In `makeup/app/config/` open the `App.ini` file. Scroll down to the database section and set it up correctly like shown below:
+In `makeup/app/` open the `App.ini` file. Scroll down to the database section and set it up correctly like shown below:
 
 [source,groovy]
 ----
