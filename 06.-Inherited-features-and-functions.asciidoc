@@ -1,4 +1,4 @@
-Each Module inherits from the parent "Module" Class. The following functions are then available to you.
+Each Module inherits from the parent "Module" Class. The following functions are then available in the Modules that you've created.
 
 ## requestData(): array
 
@@ -16,5 +16,17 @@ public function task(): string
 ## checkLogin(): bool
 
 True if the User is logged in.
+
+## setLogin(): void
+
+Register a User as logged in.
+
+## setLogout(): void
+
+Log out and destroy a Users session.
+
+## routeMod(): string
+
+Returns the name of the Module which is the context of the current page. This function will come in handy when you are in a nested module and want to intereact with the page.
 
 
