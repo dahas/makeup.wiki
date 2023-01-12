@@ -27,6 +27,6 @@ Log out and destroy a Users session.
 
 ## routeMod(): string
 
-Returns the name of the Module which is the context of the current page. This function will come in handy when you are in a nested module and want to intereact with the page.
+Returns the name of the Module which is the context of the current page. This function will come in handy when you are in a nested module and want to interact with the main page.
 
 
