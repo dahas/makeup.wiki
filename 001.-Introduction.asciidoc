@@ -22,7 +22,7 @@ The creation of every module is initiated by calling the `build()` method. You s
 The data within the `build()` method must be put in a format that the web browser can interpret. So in valid HTML. This is done by the `parse()` method, which processes the module's associated HTML template. 
 
 ==== Render
-All modules can be loaded in two ways: *directly* when requesting the website in the browser and *afterwards* by asynchronous loading of specific content. To avoid requesting the whole page when only a segment needs to be changed a JSON object with the relevant content and some meta data is rendered. The `render()` method recognizes the required format if the `render=json` parameter is appended to the URI of the asynchronous request. If the parameter is missing, the module is automatically rendered as HTML.
+All modules can be loaded in two ways: *directly* when requesting the website in the browser and *afterwards* by asynchronous loading of specific content. To avoid requesting the whole page when only a segment needs to be changed a JSON object with the relevant content and some meta data is rendered. The `render()` method recognizes the required format if the URI of the asynchronous request is appended with `?json`. If this parameter is missing, the module is automatically rendered as HTML.
 
 == Minimum requirements
 
