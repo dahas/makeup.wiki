@@ -21,13 +21,9 @@ public function task(): string
 
 True if the User is logged in.
 
-## setLogin(): void
+## auth(bool $verified): void
 
-Register a User as logged in.
-
-## setLogout(): void
-
-Log out and destroy a Users session.
+Use this function in your login/logout procedures to grant or deny a user access to protected features and content.
 
 ## routeMod(): string
 
