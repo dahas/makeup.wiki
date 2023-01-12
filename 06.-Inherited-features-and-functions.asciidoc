@@ -1,3 +1,7 @@
+Each Module inherits from the parent "Module" Class. The following functions are then available to you.
+
+## requestData(): array
+
 GET and POST vars are filtered and sanitised by default. So it is highly recommended to *NOT USE* them in your code. Please use `requestData()` to access their values:
 
 [source,groovy]
@@ -8,5 +12,9 @@ public function task(): string
     print_r($data);
 }
 ----
+
+## checkLogin(): bool
+
+True if the User is logged in.
 
 
