@@ -4,6 +4,16 @@ Each Module inherits from the parent "Module" Class. The following functions are
 
 It is recommended to return the content of your Module with `render()`. This function detects whether your Module must be returned as HTML or as a JSON-Object with some additional metadata.
 
+[source,groovy]
+----
+public function build(): string
+{
+    ...
+    $html = "The parsed content";
+    return $this->render($html);
+}
+----
+
 ## requestData(): array
 
 GET and POST vars are filtered and sanitised by default. So it is highly recommended to *NOT USE* them in your code. Please use this function to access their values:
