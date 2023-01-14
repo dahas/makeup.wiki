@@ -1,7 +1,10 @@
 Create a sample database
 ------------------------
 
-There is a SQL file `SampleDB.sql` in the makeup folder. It will create the MySQL sample database `makeup`.
+[source,groovy]
+----
+makeup --install-db
+----
 
 Database configuration
 ----------------------
