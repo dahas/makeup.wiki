@@ -41,7 +41,7 @@ All modules can be loaded in two ways: *directly* when requesting the website in
 
 == Personnel recommendations
 
-I develop my applications on a Windows PC with a Linux Subsystem (Ubuntu 22.04). This technology is called WSL2. My whole dev environment, including tools and project files, is in this subsystem. Beside the great performance and the perfect integration of VSCode WSL2 provides a simple mechanism to backup and restore the dev environment. Alternatively, there is Docker Desktop. But since Docker Desktop is also based on WSL2, its advantage only pays off if someone is struggling to set up the required stack (MySQL, Nginx, PHP, Node, etc.).
+I develop my applications on a Windows PC with a Linux Subsystem (Ubuntu 22.04). This technology is called WSL2. My whole dev environment, including tools and project files, is in this subsystem. Beside the great performance and the perfect integration of VSCode, WSL2 provides a simple mechanism to backup and restore the dev environment. Alternatively, there is Docker Desktop. But since Docker Desktop is also based on WSL2, its advantage only pays off if someone is struggling to set up the required stack (MySQL, Nginx, PHP, Node, etc.).
 
 == Getting started
 
