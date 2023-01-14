@@ -39,6 +39,10 @@ All modules can be loaded in two ways: *directly* when requesting the website in
 * PHPUnit (recommended)
 * MySQL (optional)
 
+== Personnel recommendations
+
+I develop my applications on a Windows PC with a Linux Subsystem (Ubuntu 22.04). This technology is called WSL2. My whole dev environment, including tools and project files, is in this subsystem. Beside the great performance and the perfect integration of VSCode WSL2 provides a simple mechanism to backup and restore the dev environment. 
+
 == Getting started
 
 Continue with the https://github.com/dahas/makeup2/wiki/01.-Installation-&-Usage[Installation & Usage] guide.
