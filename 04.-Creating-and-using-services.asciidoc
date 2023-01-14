@@ -15,7 +15,7 @@ $ makeup --create-service
 Using a service
 ---------------
 
-With a _service_ you can access and manipulate data in a MySQL database in an easy manner. Before you can use the _service_, you have to create a table in the database and provide some infos about this table.
+With a _service_ you can access and manipulate data in a MySQL database in an easy and safe manner. Before you can use the _service_, you have to create a table in the database and provide some infos about this table.
 
 1. Open `makeup/services/yourservice.php` and change it accordingly: + 
 + 
