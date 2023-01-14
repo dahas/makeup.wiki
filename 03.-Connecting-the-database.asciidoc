@@ -1,4 +1,4 @@
-Create a sample database
+Create a database with some sample data
 ------------------------
 
 [source,groovy]
