@@ -9,7 +9,7 @@ makeup --install-db
 Database configuration
 ----------------------
 
-In `makeup/app/` open the `App.ini` file. Scroll down to the database section and set it up correctly like shown below:
+In `makeup/app/` open the `App.ini` file. Scroll down to the database section and enter the MySQL credentials and the name of the database:
 
 [source,groovy]
 ----
@@ -17,7 +17,7 @@ In `makeup/app/` open the `App.ini` file. Scroll down to the database section an
 [database]
 host = "localhost"
 username = "root"
-password = "password"
+password = "your_password"
 db_name = "makeup"
 charset = "utf8"
 ----
